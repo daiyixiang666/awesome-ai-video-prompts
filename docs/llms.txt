@@ -12,6 +12,26 @@ A human-curated index of top-tier AI-generated short clips from X, TikTok and Do
 Takedown / contact: yixiang@umich.edu — works are removed promptly at the rights holder's request.
 
 ## Works with prompts
+- [Silhouette in Orange Fog](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2126632212263289305.html): AI video by Amira Zairi
+- [Cross-Stitch Santa Portrait](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2135877612740251702.html): Midjourney by Sgt Sref
+- [Assassin Academy Interview](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2129465092966330671.html): Seedance 2.5 by imhealingmachine
+- [Retro-Future Taxi Stand](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2132080535690518608.html): Midjourney V9 by MayorKingAI
+- [Fluted Glass Diptych](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2129472697986089275.html): GPT Image 2.6 by kold Coffee
+- [The World Within Letters](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2129245249939611938.html): GPT Image 2.6 by kold Coffee
+- [Iron-Grey Coast Oracle](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2131244906295513553.html): Midjourney V9 by artisin_ai
+- [Eyes Behind the Ferns](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2118571264013136299.html): Midjourney by Glitter Gal
+- [Harbor Photography Editorial Poster](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2122306449598795786.html): GPT Image 2 by Taaruk
+- [Spring in Geometry](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2122922665958899970.html): GPT Image 2.6 by Ziha
+- [The Rolled-Up Pool](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2132812939229122926.html): Midjourney V9 by umesh_ai
+- [One Step Into Autumn](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2118324800305111137.html): Seedance 2.0 by Viki
+- [Woodblock Demon Broadsheet](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2134005155230294454.html): Midjourney V9 by ibexdream
+- [Speed in Green Fog](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128083688219181061.html): Midjourney by Umesh
+- [Uncanny Seventies Family Photos](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2126823362777506136.html): Midjourney by G. Kim
+- [White Blooms in Dark Green](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2129222257214148830.html): Midjourney by umesh_ai
+- [Sacrilege Jewelry Close-Up](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128144184699916562.html): Midjourney by Keskin
+- [Seventies Gouache Fashion Portrait](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2124192505466061291.html): Midjourney by OscarAI
+- [Retro Ink-Line Anime Portrait](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2125134004424962458.html): Midjourney by OscarAI
+- [Loose Watercolor Drifter](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2130981390586155505.html): Midjourney V9 by Amira Zairi
 - [Photo to Abstract Poster](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2121488360317272128.html): GPT Image 2.0 by Sairah
 - [Shoreline Wraith Duel](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2122916879824306422.html): Seedance 2.5 by Vini
 - [Candy-Color Garden Paths](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2126336692827070811.html): Midjourney by Glitter Gal
@@ -192,94 +212,74 @@ Takedown / contact: yixiang@umich.edu — works are removed promptly at the righ
 - [Reading by the Lattice Window](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2096836715239674181.html): Seedance 2.5 by Harboris
 - [Giants on the Salt Plain](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2108047876576469260.html): Seedance 2.5 by Johnn
 - [Candlelight and Blades](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2099319511728153007.html): Seedance 2.5 by Zidan 子丹
-- [The Bottle of Tea](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2104761209941823672.html): Seedance 2.5 by 探路AI
-- [A Letter at the Snow Station](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2088254424510837230.html): Seedance 2.5 by M-studioAi
-- [The Old Letter by the Window](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2087880517819756621.html): Seedance 2.5 by Sheikh Sharik 2.0
-- [Bund Docks, 1990](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2075599634475667748.html): Seedance 2.0 by underwood
-- [Headphones and Camera in the Snow](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2090085230942310756.html): MiniMax Hailuo H3 by 探路AI
-- [A Day with a Film Camera](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2085684722860978256.html): Seedance 2.0 by Elisia
-- [A Flip Phone in 2004](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2107486015636275458.html): Seedance 2.5 by Johnn
-- [Black-and-White Afternoon, 1950s](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2091887878922174510.html): Seedance 2.5 by Johnn
-- [Osaka Market, 1920](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2106808379658428801.html): Seedance 2.5 by Saul Goodman
-- [The Frozen Diner](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2083389002552664385.html): Seedance 2.5 by TechHalla
-- [Tidying a Tatami Room](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2109135117834989699.html): Seedance 2.5 by 𝗦𝗮𝗻𝗶𝗮
-- [Tokyo Travel Vlog](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2071191480215969845.html): Seedance 2.0 by TSUBAKI
-- [Late Morning in a Seoul Alley](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2086806078105551218.html): Seedance 2.5 by Saul Goodman
-- [A 2000s Birthday](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2105146792681832481.html): Seedance 2.5 by 𝗦𝗮𝗻𝗶𝗮
-- [A Little Drive](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2104776214066188611.html): Seedance 2.5 by Smiling Khan
-- [Japanese Mall Vlog](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2092560049189351476.html): Seedance 2.5 by Sharon Riley
-- [Berry Scrub Settles](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2029019321364824452.html): Veo 3.1 by K
-- [A Summer Afternoon on the Farm](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2098742251472261330.html): Seedance 2.5 by 𝗦𝗮𝗻𝗶𝗮
-- [Lemon Nail Polish Ad](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2051462778192642494.html): Seedance 2.0 Fast by Shami
-- [Fixing the Old TV](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2108414240721916212.html): Seedance 2.5 by 𝗦𝗮𝗻𝗶𝗮
 
 ## Tags
-- [No specific region / 无明显地域](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/no-region.html): 228 works
-- [Cinematic realism / 写实电影感](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/cinematic-realism.html): 157 works
-- [Multi-shot edit / 多镜头剪辑](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/multi-shot.html): 143 works
-- [Fantasy / myth / 奇幻神话](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/fantasy-myth.html): 137 works
-- [Lonely / melancholy / 孤独忧郁](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/melancholy.html): 130 works
-- [Heartwarming / 温暖治愈](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/heartwarming.html): 125 works
-- [Surreal / dreamcore / 超现实梦境](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/surreal-dream.html): 117 works
-- [Japanese / 日系](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/japanese.html): 114 works
-- [Narrative short / 叙事短片](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/short-film.html): 105 works
-- [Lighthearted / 轻松欢快](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/lighthearted.html): 104 works
-- [Daily life / 日常生活](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/daily-life.html): 103 works
-- [European / 欧洲](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/european.html): 100 works
-- [Epic / 史诗壮阔](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/epic.html): 92 works
-- [Watercolor storybook / 水彩绘本](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/watercolor-storybook.html): 73 works
-- [Anime / 日系动漫](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/anime.html): 70 works
-- [Film / retro / 胶片复古](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/film-retro.html): 70 works
-- [Fashion / beauty / 时尚美妆](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/fashion-beauty.html): 67 works
-- [Nature / landscape / 自然风光](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/nature.html): 67 works
-- [Eerie / unsettling / 诡异不安](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/eerie.html): 66 works
-- [Commercial / ad look / 广告大片](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/commercial.html): 65 works
-- [Sci-fi / 科幻](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/sci-fi.html): 64 works
-- [Travel / city / 旅行城市](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/travel-city.html): 57 works
-- [Tense / thrilling / 紧张刺激](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/tense.html): 54 works
-- [Hype / adrenaline / 热血燃](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/hype.html): 54 works
-- [American / 美式](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/american.html): 54 works
-- [Romantic / 浪漫心动](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/romantic.html): 46 works
-- [Game CG / 游戏CG](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/game-cg.html): 45 works
-- [Character consistency / 角色一致性](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/character-consistency.html): 43 works
+- [No specific region / 无明显地域](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/no-region.html): 256 works
+- [Cinematic realism / 写实电影感](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/cinematic-realism.html): 176 works
+- [Fantasy / myth / 奇幻神话](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/fantasy-myth.html): 153 works
+- [Multi-shot edit / 多镜头剪辑](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/multi-shot.html): 152 works
+- [Lonely / melancholy / 孤独忧郁](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/melancholy.html): 148 works
+- [Heartwarming / 温暖治愈](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/heartwarming.html): 138 works
+- [Surreal / dreamcore / 超现实梦境](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/surreal-dream.html): 136 works
+- [Japanese / 日系](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/japanese.html): 127 works
+- [Lighthearted / 轻松欢快](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/lighthearted.html): 114 works
+- [Narrative short / 叙事短片](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/short-film.html): 112 works
+- [European / 欧洲](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/european.html): 109 works
+- [Daily life / 日常生活](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/daily-life.html): 109 works
+- [Epic / 史诗壮阔](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/epic.html): 105 works
+- [Film / retro / 胶片复古](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/film-retro.html): 94 works
+- [Fashion / beauty / 时尚美妆](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/fashion-beauty.html): 85 works
+- [Watercolor storybook / 水彩绘本](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/watercolor-storybook.html): 82 works
+- [Anime / 日系动漫](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/anime.html): 79 works
+- [Commercial / ad look / 广告大片](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/commercial.html): 78 works
+- [Eerie / unsettling / 诡异不安](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/eerie.html): 78 works
+- [Nature / landscape / 自然风光](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/nature.html): 76 works
+- [Sci-fi / 科幻](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/sci-fi.html): 75 works
+- [Travel / city / 旅行城市](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/travel-city.html): 66 works
+- [American / 美式](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/american.html): 63 works
+- [Hype / adrenaline / 热血燃](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/hype.html): 60 works
+- [Tense / thrilling / 紧张刺激](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/tense.html): 59 works
+- [Romantic / 浪漫心动](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/romantic.html): 51 works
+- [Historical / period / 历史年代](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/historical.html): 49 works
+- [Character consistency / 角色一致性](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/character-consistency.html): 49 works
+- [Game CG / 游戏CG](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/game-cg.html): 46 works
+- [Romance / youth / 爱情青春](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/romance-youth.html): 43 works
 - [Documentary handheld / 纪实手持](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/documentary-handheld.html): 42 works
 - [Vlog / vlog](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/vlog.html): 41 works
-- [Historical / period / 历史年代](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/historical.html): 40 works
-- [Romance / youth / 爱情青春](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/romance-youth.html): 39 works
-- [Martial arts / action / 武侠打斗](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/martial-arts-action.html): 34 works
-- [Pets / animals / 宠物动物](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/animals.html): 34 works
-- [One-take / 一镜到底](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/one-take.html): 34 works
-- [3D cartoon / 3D卡通](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/3d-cartoon.html): 31 works
-- [Other regions / 其他地域](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/other-region.html): 31 works
-- [Chinese / 中式](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/chinese.html): 30 works
-- [Comedy / 喜剧搞笑](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/comedy.html): 29 works
-- [Sports / extreme / 运动极限](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/sports-extreme.html): 25 works
-- [Product / 产品](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/product.html): 24 works
-- [Thriller / mystery / 悬疑惊悚](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/thriller.html): 22 works
+- [Martial arts / action / 武侠打斗](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/martial-arts-action.html): 40 works
+- [Pets / animals / 宠物动物](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/animals.html): 40 works
+- [Chinese / 中式](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/chinese.html): 37 works
+- [3D cartoon / 3D卡通](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/3d-cartoon.html): 36 works
+- [One-take / 一镜到底](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/one-take.html): 36 works
+- [Other regions / 其他地域](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/other-region.html): 34 works
+- [Comedy / 喜剧搞笑](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/comedy.html): 32 works
+- [Sports / extreme / 运动极限](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/sports-extreme.html): 27 works
+- [Product / 产品](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/product.html): 25 works
+- [Thriller / mystery / 悬疑惊悚](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/thriller.html): 23 works
+- [Chinese ink / guofeng / 国风水墨](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/chinese-ink.html): 22 works
+- [Transformation transition / 变身转场](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/transformation-transition.html): 22 works
+- [Trailer / 预告片](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/trailer.html): 22 works
 - [Micro-expression close-up / 微表情特写](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/micro-expression.html): 22 works
-- [Trailer / 预告片](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/trailer.html): 21 works
+- [Music video / MV](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/music-video.html): 21 works
 - [Slow motion / 慢动作](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/slow-motion.html): 21 works
 - [Korean / 韩系](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/region/korean.html): 21 works
 - [Ad / TVC / 广告TVC](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/tvc.html): 20 works
-- [Music video / MV](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/music-video.html): 19 works
-- [Transformation transition / 变身转场](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/transformation-transition.html): 19 works
 - [First-person POV / 第一人称](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/pov.html): 18 works
 - [Demo / tutorial / 演示教程](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/demo-tutorial.html): 17 works
+- [Cyberpunk neon / 赛博霓虹](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/cyberpunk-neon.html): 16 works
+- [Food / 美食](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/food.html): 16 works
 - [Storyboard grid / 宫格分镜](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/storyboard-grid.html): 15 works
-- [Food / 美食](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/food.html): 15 works
 - [Black and white / 黑白影像](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/black-and-white.html): 15 works
-- [Cyberpunk neon / 赛博霓虹](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/cyberpunk-neon.html): 15 works
-- [Chinese ink / guofeng / 国风水墨](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/chinese-ink.html): 14 works
-- [Music / dance / 音乐舞蹈](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/music-dance.html): 12 works
-- [Meme / sketch / 梗段子](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/meme-sketch.html): 11 works
-- [Beat-synced edit / 卡点节奏](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/beat-sync.html): 11 works
-- [Automotive / 汽车](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/automotive.html): 10 works
-- [Horror / 恐怖](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/horror.html): 10 works
-- [Tearjerker / 催泪伤感](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/tearjerker.html): 10 works
-- [Claymation / stop-motion / 黏土定格](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/claymation.html): 8 works
+- [Music / dance / 音乐舞蹈](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/music-dance.html): 13 works
+- [Meme / sketch / 梗段子](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/use/meme-sketch.html): 12 works
+- [Automotive / 汽车](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/automotive.html): 12 works
+- [Horror / 恐怖](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/horror.html): 12 works
+- [Beat-synced edit / 卡点节奏](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/beat-sync.html): 12 works
+- [Tearjerker / 催泪伤感](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/mood/tearjerker.html): 11 works
+- [Claymation / stop-motion / 黏土定格](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/style/claymation.html): 10 works
 - [Gaming / 游戏电竞](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/gaming.html): 7 works
+- [Dialogue / lip-sync / 对白口型](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/dialogue-lipsync.html): 6 works
 - [Orbit shot / 环绕运镜](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/orbit-shot.html): 6 works
-- [Dialogue / lip-sync / 对白口型](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/dialogue-lipsync.html): 5 works
 - [Family / 亲情](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/family.html): 5 works
 - [First / last frame / 首尾帧](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/technique/first-last-frame.html): 4 works
 - [Disaster / 灾难](https://daiyixiang666.github.io/awesome-ai-video-prompts/en/t/genre/disaster.html): 4 works

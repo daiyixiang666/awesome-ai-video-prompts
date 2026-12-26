@@ -1,5 +1,3936 @@
 [
  {
+  "id": "web-2126470165609222301",
+  "title": "纸铁路",
+  "title_en": "The Paper Railway",
+  "desc": "红色小火车从空白线稿驶过，沿途的农场、河流、海滨小镇随之折出颜色，最后入夜亮灯。",
+  "desc_en": "A red toy train crosses a blank line drawing as farms, rivers and seaside towns fold up into colour around it. Tilt-shift depth gives it a handmade paper feel.",
+  "creator": "Shikhar",
+  "handle": "@xikhar",
+  "platform": "X",
+  "url": "https://x.com/xikhar/status/2126470165609222301",
+  "model": "Claude Opus 5.5",
+  "likes": 4451,
+  "postedAt": "2026-11-28",
+  "orientation": "landscape",
+  "duration": 39.06,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/web-2126470165609222301.mp4",
+  "tags": {
+   "画风": [
+    "水彩绘本",
+    "黏土定格"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "旅行城市",
+    "自然风光"
+   ],
+   "情绪": [
+    "温暖治愈",
+    "轻松欢快"
+   ]
+  },
+  "medium": "web",
+  "made_with": "Claude Opus 5.5",
+  "stack": [
+   "three.js"
+  ],
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/web-2126470165609222301.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/web-2126470165609222301.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/web-2126470165609222301.jpg",
+  "tags_en": {
+   "style": [
+    "watercolor-storybook",
+    "claymation"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "travel-city",
+    "nature"
+   ],
+   "mood": [
+    "heartwarming",
+    "lighthearted"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2130767474715189378",
+  "title": "千人列阵",
+  "title_en": "Ritual Portraits at Dusk",
+  "desc": "V9 的摄影艺术向四图：暮色里红头巾的女人、整齐排列的白衣方阵与一抹红、戴黑色硬壳头冠的白袍者、同心圆状的人群。像一部史诗片的剧照。",
+  "desc_en": "A woman wrapped in a red scarf looks back against a blue dusk sky. The set of epic-film stills also uses geometric crowds and ceremonial costume.",
+  "creator": "Dogan Ural",
+  "handle": "@doganuraldesign",
+  "platform": "X",
+  "url": "https://x.com/doganuraldesign/status/2130767474715189378",
+  "model": "Midjourney V9",
+  "likes": 756,
+  "postedAt": "2026-12-09",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "其他地域"
+   ],
+   "题材": [
+    "历史年代",
+    "时尚美妆"
+   ],
+   "情绪": [
+    "史诗壮阔"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2130767474715189378.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2130767474715189378.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2130767474715189378.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130767474715189378_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130767474715189378_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130767474715189378_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism"
+   ],
+   "region": [
+    "other-region"
+   ],
+   "genre": [
+    "historical",
+    "fashion-beauty"
+   ],
+   "mood": [
+    "epic"
+   ]
+  }
+ },
+ {
+  "id": "web-2128263478398095670",
+  "title": "纸艺贝克街221B",
+  "title_en": "Papercraft Baker Street",
+  "desc": "Gemini 4 Neon 配合 three.js 做的纸艺风贝克街 221B，层层纸片搭出维多利亚街景。作者附带 papercraft skill。",
+  "desc_en": "A web scene built with three.js recreates Victorian London around 221B Baker Street as layered papercraft. The consistent paper texture gives it a distinctive miniature look.",
+  "creator": "Shikhar",
+  "handle": "@xikhar",
+  "platform": "X",
+  "url": "https://x.com/xikhar/status/2128263478398095670",
+  "model": "Gemini 4 Neon",
+  "likes": 643,
+  "postedAt": "2026-12-02",
+  "orientation": "landscape",
+  "duration": 23.4,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/web-2128263478398095670.mp4",
+  "tags": {
+   "画风": [
+    "3D卡通"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "旅行城市",
+    "历史年代"
+   ],
+   "情绪": [
+    "温暖治愈"
+   ]
+  },
+  "medium": "web",
+  "made_with": "Gemini 4 Neon",
+  "stack": [
+   "three.js",
+   "papercraft"
+  ],
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/web-2128263478398095670.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/web-2128263478398095670.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/web-2128263478398095670.jpg",
+  "tags_en": {
+   "style": [
+    "3d-cartoon"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "travel-city",
+    "historical"
+   ],
+   "mood": [
+    "heartwarming"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2132069870426607747",
+  "title": "逆光机场",
+  "title_en": "Backlit Skies Over the Freeway",
+  "desc": "强逆光与镜头虚化中，飞机掠过黄昏的城市与公路，像电影静帧。",
+  "desc_en": "Blurred aircraft sweep over a busy freeway and city at dusk, seen past a silhouetted figure. Strong backlight and soft focus make it look like a film frame.",
+  "creator": "VOAO",
+  "handle": "@MaxVOAO",
+  "platform": "X",
+  "url": "https://x.com/MaxVOAO/status/2132069870426607747",
+  "model": "Midjourney V9",
+  "likes": 544,
+  "postedAt": "2026-12-13",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "科幻",
+    "旅行城市"
+   ],
+   "情绪": [
+    "孤独忧郁",
+    "史诗壮阔"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2132069870426607747.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2132069870426607747.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2132069870426607747.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132069870426607747_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132069870426607747_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132069870426607747_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "sci-fi",
+    "travel-city"
+   ],
+   "mood": [
+    "melancholy",
+    "epic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2127062508024533103",
+  "title": "情绪板习作",
+  "title_en": "Low-Key Moodboard Study",
+  "desc": "一组暗调情绪板图像，强光切割下的人物面孔与镜片反光。",
+  "desc_en": "A man adjusting his glasses emerges from darkness under a hard slice of light. The moodboard series relies on high contrast and lens reflections.",
+  "creator": "Timeless",
+  "handle": "@Timeless_aiart",
+  "platform": "X",
+  "url": "https://x.com/Timeless_aiart/status/2127062508024533103",
+  "likes": 488,
+  "postedAt": "2026-11-29",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "悬疑惊悚",
+    "时尚美妆"
+   ],
+   "情绪": [
+    "紧张刺激"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2127062508024533103.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2127062508024533103.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2127062508024533103.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127062508024533103_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127062508024533103_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127062508024533103_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism",
+    "film-retro"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "thriller",
+    "fashion-beauty"
+   ],
+   "mood": [
+    "tense"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2128445390995554465",
+  "title": "夜遇",
+  "title_en": "Night Meeting by Bridge",
+  "desc": "雪夜石桥边的小屋亮着暖窗，月晕般的光雾笼罩河面，两个小人影在桥上相遇。",
+  "desc_en": "Warm windows glow beside a stone bridge where two small figures meet on a winter night. Hazy light and reflections evoke a romantic landscape painting.",
+  "creator": "Leiko Tar",
+  "handle": "@LeikoTar",
+  "platform": "X",
+  "url": "https://x.com/LeikoTar/status/2128445390995554465",
+  "likes": 485,
+  "postedAt": "2026-12-03",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "水彩绘本"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "自然风光"
+   ],
+   "情绪": [
+    "温暖治愈",
+    "浪漫心动"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2128445390995554465.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128445390995554465.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2128445390995554465.jpg",
+  "tags_en": {
+   "style": [
+    "watercolor-storybook"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "nature"
+   ],
+   "mood": [
+    "heartwarming",
+    "romantic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2126632212263289305",
+  "title": "体积雾剪影",
+  "title_en": "Silhouette in Orange Fog",
+  "desc": "橙色大雾里一座巨岩与独行者的剪影，逆光让空气有了层次。",
+  "desc_en": "A lone figure walks toward a colossal rock-like structure through orange haze. Backlight and volumetric fog give the frame depth and scale.",
+  "creator": "Amira Zairi",
+  "handle": "@azed_ai",
+  "platform": "X",
+  "url": "https://x.com/azed_ai/status/2126632212263289305",
+  "prompt": "A cinematic rendering of [subject] in [setting], illuminated by [lighting style], dense volumetric fog creating atmospheric layers, warm backlighting, subtle glowing particles, deep shadows, dramatic silhouettes, realistic light",
+  "promptSource": "正文",
+  "likes": 476,
+  "postedAt": "2026-11-28",
+  "orientation": "landscape",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "科幻"
+   ],
+   "情绪": [
+    "史诗壮阔",
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2126632212263289305.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2126632212263289305.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2126632212263289305.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126632212263289305_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126632212263289305_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126632212263289305_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "sci-fi"
+   ],
+   "mood": [
+    "epic",
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2131209140454261126",
+  "title": "麦田浴缸",
+  "title_en": "Bathtub in the Wheat Field",
+  "desc": "金色麦田中央放着一只浴缸，人躺在里面，重胶片颗粒的超现实画面。",
+  "desc_en": "A man with a rifle rests in an old bathtub in the middle of a golden wheat field. Heavy film grain and a wide blue sky give the scene a quiet, surreal calm.",
+  "creator": "VictorInFocus",
+  "handle": "@VictorInFocus",
+  "platform": "X",
+  "url": "https://x.com/VictorInFocus/status/2131209140454261126",
+  "model": "Midjourney V9",
+  "likes": 473,
+  "postedAt": "2026-12-11",
+  "orientation": "landscape",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "日常生活",
+    "自然风光"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2131209140454261126.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2131209140454261126.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2131209140454261126.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2131209140454261126_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2131209140454261126_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2131209140454261126_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "surreal-dream"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "daily-life",
+    "nature"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2135877612740251702",
+  "title": "十字绣圣诞肖像",
+  "title_en": "Cross-Stitch Santa Portrait",
+  "desc": "圣诞老人、驯鹿、精灵和老奶奶，全部以十字绣针脚感立在纯蓝底上。",
+  "desc_en": "Santa Claus gazes upward against a flat blue background, rendered with visible cross-stitch texture. It reads like a retro holiday poster.",
+  "creator": "Sgt Sref",
+  "handle": "@sergeantsref",
+  "platform": "X",
+  "url": "https://x.com/sergeantsref/status/2135877612740251702",
+  "model": "Midjourney",
+  "prompt": "--sref 2091104745",
+  "promptSource": "正文",
+  "likes": 469,
+  "postedAt": "2026-12-23",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "水彩绘本",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "日常生活"
+   ],
+   "情绪": [
+    "温暖治愈"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2135877612740251702.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2135877612740251702.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2135877612740251702.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2135877612740251702_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2135877612740251702_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2135877612740251702_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "watercolor-storybook",
+    "film-retro"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "daily-life"
+   ],
+   "mood": [
+    "heartwarming"
+   ]
+  }
+ },
+ {
+  "id": "x-2134497424378925093",
+  "title": "一羊走过文物史",
+  "title_en": "A Ram Through History",
+  "desc": "头顶小火苗的金羊从甲骨文、青铜器、玉雕、皮影、剪纸一路跑到今日万家灯火。",
+  "desc_en": "A golden ram with a small flame runs through oracle bones, bronzes, jade, shadow puppetry and paper cutting to present-day city lights. One spark links the material transitions.",
+  "creator": "Nie",
+  "handle": "@550668700Nie",
+  "platform": "X",
+  "url": "https://x.com/550668700Nie/status/2134497424378925093",
+  "model": "Kling 4.5",
+  "likes": 468,
+  "postedAt": "2026-12-20",
+  "orientation": "landscape",
+  "duration": 45.0,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2134497424378925093.mp4",
+  "tags": {
+   "画风": [
+    "国风水墨",
+    "黏土定格"
+   ],
+   "地域氛围": [
+    "中式"
+   ],
+   "题材": [
+    "历史年代",
+    "奇幻神话"
+   ],
+   "情绪": [
+    "温暖治愈",
+    "史诗壮阔"
+   ],
+   "镜头技法": [
+    "变身转场",
+    "多镜头剪辑",
+    "角色一致性"
+   ],
+   "用途": [
+    "叙事短片"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2134497424378925093.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2134497424378925093.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2134497424378925093.jpg",
+  "tags_en": {
+   "style": [
+    "chinese-ink",
+    "claymation"
+   ],
+   "region": [
+    "chinese"
+   ],
+   "genre": [
+    "historical",
+    "fantasy-myth"
+   ],
+   "mood": [
+    "heartwarming",
+    "epic"
+   ],
+   "technique": [
+    "transformation-transition",
+    "multi-shot",
+    "character-consistency"
+   ],
+   "use": [
+    "short-film"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2126072417948717147",
+  "title": "霓虹都市",
+  "title_en": "Retro Neon City Night",
+  "desc": "深夜街道的车灯倒影、星空与粉紫霓虹，复古未来主义氛围浓厚。",
+  "desc_en": "Taillights reflect on a wet street under a starry sky and pink-blue neon towers. The image has a strong retro-futurist, synthwave mood.",
+  "creator": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+  "handle": "@Julianc_AI",
+  "platform": "X",
+  "url": "https://x.com/Julianc_AI/status/2126072417948717147",
+  "likes": 415,
+  "postedAt": "2026-11-26",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "赛博霓虹",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "旅行城市",
+    "科幻"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2126072417948717147.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2126072417948717147.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2126072417948717147.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126072417948717147_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126072417948717147_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126072417948717147_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cyberpunk-neon",
+    "film-retro"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "travel-city",
+    "sci-fi"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "x-2133027409624740087",
+  "title": "墨战",
+  "title_en": "War in Ink",
+  "desc": "泼墨里人马混战，刀锋、墨浪和龙形笔势卷成漩涡，镜头在飞白间穿行。",
+  "desc_en": "Riders and warriors clash in splashed ink as blades, waves and dragon-like strokes swirl into a vortex. The brush textures grow with the motion.",
+  "creator": "歸藏(guizang.ai)",
+  "handle": "@op7418",
+  "platform": "X",
+  "url": "https://x.com/op7418/status/2133027409624740087",
+  "model": "Kling 4.5",
+  "likes": 382,
+  "postedAt": "2026-12-16",
+  "orientation": "landscape",
+  "duration": 45.0,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2133027409624740087.mp4",
+  "tags": {
+   "画风": [
+    "国风水墨"
+   ],
+   "地域氛围": [
+    "中式"
+   ],
+   "题材": [
+    "武侠打斗",
+    "历史年代"
+   ],
+   "情绪": [
+    "热血燃",
+    "史诗壮阔"
+   ],
+   "镜头技法": [
+    "多镜头剪辑"
+   ],
+   "用途": [
+    "叙事短片"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2133027409624740087.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2133027409624740087.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2133027409624740087.jpg",
+  "tags_en": {
+   "style": [
+    "chinese-ink"
+   ],
+   "region": [
+    "chinese"
+   ],
+   "genre": [
+    "martial-arts-action",
+    "historical"
+   ],
+   "mood": [
+    "hype",
+    "epic"
+   ],
+   "technique": [
+    "multi-shot"
+   ],
+   "use": [
+    "short-film"
+   ]
+  }
+ },
+ {
+  "id": "x-2129465092966330671",
+  "title": "暗杀学院面试",
+  "title_en": "Assassin Academy Interview",
+  "desc": "双丸子头小特工在纯白大厅里扑向西装教官，招招落空，最后递出一张名片。",
+  "desc_en": "A tiny agent with twin buns lunges at a suited instructor in a white hall, misses every time, then hands over a business card. Saturated flat animation with elastic poses.",
+  "creator": "imhealingmachine",
+  "handle": "@imhealmachine",
+  "platform": "X",
+  "url": "https://x.com/imhealmachine/status/2129465092966330671",
+  "model": "Seedance 2.5",
+  "prompt": "[角色设定图 Niji 8 提示词]\n{Character Description}, two views, fullbody front, closeup face, simple white background --sref 2669791333 --profile pwi1knq --sw 1000 --stylize 250 --niji 8",
+  "promptSource": "作者评论",
+  "likes": 374,
+  "postedAt": "2026-12-06",
+  "orientation": "landscape",
+  "duration": 60.0,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2129465092966330671.mp4",
+  "tags": {
+   "画风": [
+    "日系动漫"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "喜剧搞笑",
+    "武侠打斗"
+   ],
+   "情绪": [
+    "轻松欢快"
+   ],
+   "镜头技法": [
+    "多镜头剪辑",
+    "角色一致性"
+   ],
+   "用途": [
+    "梗段子"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2129465092966330671.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2129465092966330671.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2129465092966330671.jpg",
+  "tags_en": {
+   "style": [
+    "anime"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "comedy",
+    "martial-arts-action"
+   ],
+   "mood": [
+    "lighthearted"
+   ],
+   "technique": [
+    "multi-shot",
+    "character-consistency"
+   ],
+   "use": [
+    "meme-sketch"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2132080535690518608",
+  "title": "复古未来的 Wes Anderson",
+  "title_en": "Retro-Future Taxi Stand",
+  "desc": "绿色圆润小车停在螺旋式停车楼里，对称构图与粉绿色调，像 Wes Anderson 的复古未来片场。",
+  "desc_en": "A woman leans on a rounded mint-green taxi beneath stacked curving overpasses on a rainy evening. The retrofuturist design and muted green palette evoke a Wes Anderson set.",
+  "creator": "MayorKingAI",
+  "handle": "@MayorKingAI",
+  "platform": "X",
+  "url": "https://x.com/MayorKingAI/status/2132080535690518608",
+  "model": "Midjourney V9",
+  "prompt": "[Subject and action] in [setting], photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw",
+  "promptSource": "正文",
+  "likes": 336,
+  "postedAt": "2026-12-13",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "其他地域"
+   ],
+   "题材": [
+    "科幻",
+    "汽车"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2132080535690518608.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2132080535690518608.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2132080535690518608.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132080535690518608_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132080535690518608_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132080535690518608_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism",
+    "film-retro"
+   ],
+   "region": [
+    "other-region"
+   ],
+   "genre": [
+    "sci-fi",
+    "automotive"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2124231379571392932",
+  "title": "在流动中的传统",
+  "title_en": "Tradition in Flow Koi",
+  "desc": "荣获 AI Fine Art Awards 2026 抽象与观念类金奖的《Yuka — Tradition in Flow》系列，以和服与流动色彩探讨传统。",
+  "desc_en": "A figure in a flowing koi-patterned garment lies surrounded by swimming carp. The award-winning conceptual series explores tradition through kimono imagery and moving colour.",
+  "creator": "Risa",
+  "handle": "@kantakanta1233",
+  "platform": "X",
+  "url": "https://x.com/kantakanta1233/status/2124231379571392932",
+  "likes": 330,
+  "postedAt": "2026-11-21",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "广告大片"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "时尚美妆"
+   ],
+   "情绪": [
+    "浪漫心动"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2124231379571392932.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2124231379571392932.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2124231379571392932.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124231379571392932_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124231379571392932_3.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "commercial"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "fashion-beauty"
+   ],
+   "mood": [
+    "romantic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2132412278771486852",
+  "title": "橙底光环牛仔",
+  "title_en": "Halo Cowboy on Orange",
+  "desc": "橙红底上的黑色剪影戴着一圈灯珠帽檐，土星环、奔马都被拉成发光的残影。",
+  "desc_en": "A black cowboy silhouette wears a ring of glowing lights around the hat against an orange-red ground. Heavy grain and a tight palette give the series a strong identity.",
+  "creator": "kuba",
+  "handle": "@kubadesign",
+  "platform": "X",
+  "url": "https://x.com/kubadesign/status/2132412278771486852",
+  "model": "Midjourney V9",
+  "likes": 330,
+  "postedAt": "2026-12-14",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "奇幻神话",
+    "时尚美妆"
+   ],
+   "情绪": [
+    "孤独忧郁",
+    "史诗壮阔"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2132412278771486852.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2132412278771486852.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2132412278771486852.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132412278771486852_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132412278771486852_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132412278771486852_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "surreal-dream"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "fantasy-myth",
+    "fashion-beauty"
+   ],
+   "mood": [
+    "melancholy",
+    "epic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2130797292961558915",
+  "title": "奥尼尔圆筒",
+  "title_en": "O'Neill Cylinder Colony",
+  "desc": "Midjourney V9 \"Thinking\" 模式画的奥尼尔圆筒太空殖民地：田野与小镇沿着圆筒内壁向上卷起，光束穿过中心轴。尺度感和空气透视让概念一眼可读。",
+  "desc_en": "A lone figure looks across a space habitat where fields and towns curve up overhead. Scale and atmospheric perspective make the concept instantly readable.",
+  "creator": "Dogan Ural",
+  "handle": "@doganuraldesign",
+  "platform": "X",
+  "url": "https://x.com/doganuraldesign/status/2130797292961558915",
+  "model": "Midjourney V9 (Thinking)",
+  "likes": 326,
+  "postedAt": "2026-12-09",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感",
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "科幻",
+    "自然风光"
+   ],
+   "情绪": [
+    "史诗壮阔"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2130797292961558915.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2130797292961558915.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2130797292961558915.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130797292961558915_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130797292961558915_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130797292961558915_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism",
+    "surreal-dream"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "sci-fi",
+    "nature"
+   ],
+   "mood": [
+    "epic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2124836256102097185",
+  "title": "像素消散",
+  "title_en": "Dissolving Into Pixels",
+  "desc": "五个少女由写实渐变为像素方块，在蓝光中逐步溶解，Niji 8 的概念测试。",
+  "desc_en": "Five views of a schoolgirl shift from detailed anime rendering into pixel blocks. Blue light unifies this visual concept of a person dissolving.",
+  "creator": "シロナガス| AIart",
+  "handle": "@shironagasu_ai",
+  "platform": "X",
+  "url": "https://x.com/shironagasu_ai/status/2124836256102097185",
+  "model": "Niji 8",
+  "likes": 323,
+  "postedAt": "2026-11-23",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "日系动漫"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "科幻",
+    "爱情青春"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2124836256102097185.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2124836256102097185.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2124836256102097185.jpg",
+  "tags_en": {
+   "style": [
+    "anime"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "sci-fi",
+    "romance-youth"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2129472697986089275",
+  "title": "长虹玻璃双联画",
+  "title_en": "Fluted Glass Diptych",
+  "desc": "上半是红色单椅、老跑车、红掌花的静物照，下半同一画面被细密长虹玻璃折射成竖向色带。",
+  "desc_en": "A glossy red chair is shown crisply above and refracted into vertical bands through fluted glass below. The clear contrast and magazine layout work well.",
+  "creator": "kold Coffee",
+  "handle": "@sipteaandcoffee",
+  "platform": "X",
+  "url": "https://x.com/sipteaandcoffee/status/2129472697986089275",
+  "model": "GPT Image 2.6",
+  "prompt": "For each uploaded photo, generate one standalone, high-end art diptych (two-panel) poster. Do not join, mix, or combine different photos.  The canvas must be strictly vertical with an aspect ratio of 3:4, divided into upper and lower areas of 50% each. Separate them naturally with a clean, straight horizontal line. Do not use frames, cards, tape, torn paper, curled edges, collage-style shadows, or decorative borders.  The overall style should blend realistic photography, luxury brand advertising, experimental photography, contemporary optical art, minimalism, and sophisticated editorial design.  【Upper Half】  Faithfully preserve the corresponding original photo.  For people or animals, do not alter individual characteristics, facial features, eyes, expressions, fur or hair, clothing, movements, or poses.  For flowers, plants, buildings, landscapes, vehicles, or still lifes, do not alter outlines, structure, placement, material qualities, perspective, the surrounding environment, depth of field, natural light and shadows, or color relationships.  The only permitted adjustments are subtle, high-quality color grading, exposure optimization, and natural background extension. Do not stretch, distort, or replace the subject, or add unrelated elements.  Place the original photo across the entire upper half, covering it edge to edge with no margins at the top, left, right, or center dividing line. Render it with the refined, realistic photographic quality of a high-end art magazine.  【Lower Half】  Use only the same original photo as the visual reference, preserving the subject’s characteristics, main structure, pose, spatial relationships, and original colors.  Place a single sheet of fluted glass with an ultra-high-density pattern of extremely fine, continuous vertical ribs across 100% of the lower half, in front of the entire area. The glass should extend from the top to the bottom of the lower half and cover it completely from left to right.  The glass texture must be strictly vertical, with a density approximately 3–5 times that of typical fluted glass, forming an extremely fine, continuous optical grid.  Give the glass realistic variations in transparency, soft highlights, edge reflections, light transmission, and depth through refraction. Avoid the appearance of striped stickers, ordinary blinds, rain-covered glass, motion blur, or simple digital filters.  Add vertical, wavy distortion, positional shifts, stretching, prismatic image splitting, and refraction into elongated bands of color to the subject and background. However, do not accidentally deform the subject’s actual physical structure.  【Visual Focus and Light Refraction】  Automatically identify the visual center of the original photo.  For people or animals, use the eyes or face as the reference; for flowers, the center of the flower; for buildings, a distinctive structural feature; for landscapes, the main visual focal point; and for still lifes, the central detail.  Keep the glass present in the central area, maintaining approximately 85–95% visual transparency and reducing refraction so that the subject’s key identifying features remain clearly recognizable.  Smoothly increase the refraction intensity from the center outward, avoiding circular or rectangular masks or unnatural, sharply defined boundaries.  In the surrounding areas, use approximately 75–95% intensity to create dense vertical bands of light, fragmented forms, and abstract light and shadow. At the same time, preserve the overall composition and color impression of the original photo.  Do not allow the subject to disappear, duplicate, or become fragmented, or facial features to shift out of position or limbs to become distorted.  【Color, Lighting, and Texture】  Extract the background colors and colors created by refraction from the original photo. You may use low-contrast cream white, warm beige, light gray, soft gradients, and similar colors.  Use soft, commercial-photography-style lighting to highlight the realistic glass texture.  Avoid blown-out reflections, neon colors, messy patches of light, and cheap-looking special effects.  【Typography】  Add a meaningful English title, a short subtitle, or numbering subtly.  Combine a high-contrast serif typeface with thin strokes and varying stroke weights with small, simple sans-serif lettering in a free, sophisticated, asymmetrical layout.  Do not let the text obscure the subject’s visual focal point. Do not include garbled text, meaningless English, pseudo-English, or watermarks.",
+  "promptSource": "正文",
+  "likes": 320,
+  "postedAt": "2026-12-06",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "广告大片"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "产品"
+   ],
+   "情绪": [
+    "轻松欢快"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2129472697986089275.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2129472697986089275.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2129472697986089275.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2129472697986089275_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2129472697986089275_3.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "commercial"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "product"
+   ],
+   "mood": [
+    "lighthearted"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2128197734586892352",
+  "title": "午后新风格",
+  "title_en": "Painterly Cinematic Character Portrait",
+  "desc": "作者一个下午试出的新风格：人物像画中人般带电影感，色调温润、笔触含蓄。",
+  "desc_en": "A bobbed woman in round glasses and a red jacket stands with eyes closed in warm window light. Soft brushwork gives an animated character the quality of a film still.",
+  "creator": "OscarAI",
+  "handle": "@Artedeingenio",
+  "platform": "X",
+  "url": "https://x.com/Artedeingenio/status/2128197734586892352",
+  "model": "Midjourney",
+  "likes": 303,
+  "postedAt": "2026-12-02",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "3D卡通",
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "日常生活"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2128197734586892352.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128197734586892352.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2128197734586892352.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128197734586892352_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128197734586892352_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128197734586892352_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "3d-cartoon",
+    "cinematic-realism"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "daily-life"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "x-2133079682765488608",
+  "title": "墨侠闯进茶杯",
+  "title_en": "Ink Swordsman in Teacup",
+  "desc": "水墨小侠从宣纸跳出，踩过木桌、跃进青花瓷杯穿越水乡，最后回到画卷。",
+  "desc_en": "A small ink-painted swordsman jumps off the paper, crosses a desk and dives into a porcelain cup to travel a water town. 2D character and live-action macro blend seamlessly.",
+  "creator": "ProofOfVibe",
+  "handle": "@ProofOfVibe_HQ",
+  "platform": "X",
+  "url": "https://x.com/ProofOfVibe_HQ/status/2133079682765488608",
+  "model": "Kling 4.5",
+  "likes": 298,
+  "postedAt": "2026-12-16",
+  "orientation": "landscape",
+  "duration": 45.0,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2133079682765488608.mp4",
+  "tags": {
+   "画风": [
+    "国风水墨",
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "中式"
+   ],
+   "题材": [
+    "奇幻神话"
+   ],
+   "情绪": [
+    "轻松欢快"
+   ],
+   "镜头技法": [
+    "变身转场",
+    "多镜头剪辑",
+    "角色一致性"
+   ],
+   "用途": [
+    "叙事短片"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2133079682765488608.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2133079682765488608.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2133079682765488608.jpg",
+  "tags_en": {
+   "style": [
+    "chinese-ink",
+    "cinematic-realism"
+   ],
+   "region": [
+    "chinese"
+   ],
+   "genre": [
+    "fantasy-myth"
+   ],
+   "mood": [
+    "lighthearted"
+   ],
+   "technique": [
+    "transformation-transition",
+    "multi-shot",
+    "character-consistency"
+   ],
+   "use": [
+    "short-film"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2128459245641142730",
+  "title": "绿面具少女",
+  "title_en": "Girl With Jade Mask",
+  "desc": "墨绿与朱红泼溅的和风少女，手持烟杆，半张翡翠面具遮脸。",
+  "desc_en": "A girl holds a pale green half mask and a long pipe in an ink-green and vermilion world. Rough print-like texture mixes Japanese motifs with a cyber edge.",
+  "creator": "eraser",
+  "handle": "@eraser_creater",
+  "platform": "X",
+  "url": "https://x.com/eraser_creater/status/2128459245641142730",
+  "likes": 280,
+  "postedAt": "2026-12-03",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "日系动漫",
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "奇幻神话"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2128459245641142730.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128459245641142730.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2128459245641142730.jpg",
+  "tags_en": {
+   "style": [
+    "anime",
+    "surreal-dream"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "fantasy-myth"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2132148377571701188",
+  "title": "举刃",
+  "title_en": "Behind the Raised Blade",
+  "desc": "特写女子举起长刀遮住半张脸，青绿冷调与皮肤暖色对比。",
+  "desc_en": "A close portrait of a woman raising a long blade that half covers her face. Teal shadows against warm skin give it the look of a film poster.",
+  "creator": "lloydcreates",
+  "handle": "@lloydcreates",
+  "platform": "X",
+  "url": "https://x.com/lloydcreates/status/2132148377571701188",
+  "model": "Midjourney V9",
+  "likes": 278,
+  "postedAt": "2026-12-13",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "武侠打斗"
+   ],
+   "情绪": [
+    "紧张刺激"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2132148377571701188.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2132148377571701188.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2132148377571701188.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132148377571701188_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132148377571701188_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132148377571701188_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism",
+    "film-retro"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "martial-arts-action"
+   ],
+   "mood": [
+    "tense"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2127188482309095623",
+  "title": "电路蝴蝶",
+  "title_en": "Circuit Board Butterfly Specimen",
+  "desc": "黑底上的蝴蝶标本，翅膀由绿白电路板、电容与金属零件拼成，像一枚来自未来的昆虫学图鉴。",
+  "desc_en": "A butterfly built from circuit parts, components and metal hardware sits on black. It looks like a plate from a futuristic entomology atlas.",
+  "creator": "goo.vision",
+  "handle": "@goo_vision",
+  "platform": "X",
+  "url": "https://x.com/goo_vision/status/2127188482309095623",
+  "likes": 271,
+  "postedAt": "2026-11-29",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "广告大片"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "科幻",
+    "宠物动物"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2127188482309095623.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2127188482309095623.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2127188482309095623.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127188482309095623_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127188482309095623_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127188482309095623_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "commercial"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "sci-fi",
+    "animals"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2125209678460420588",
+  "title": "红衣古风",
+  "title_en": "Crimson Hanfu Editorial",
+  "desc": "红色汉服与银饰、斑驳古建筑背景，人物半隐在帘幕之中，像时尚大片。",
+  "desc_en": "A woman in red hanfu and silver ornaments is half hidden by curtains before old architecture. Chinese period styling meets fashion photography.",
+  "creator": "Zidan 子丹",
+  "handle": "@liluocheng13",
+  "platform": "X",
+  "url": "https://x.com/liluocheng13/status/2125209678460420588",
+  "model": "GPT Image / Midjourney",
+  "likes": 271,
+  "postedAt": "2026-11-24",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "广告大片",
+    "国风水墨"
+   ],
+   "地域氛围": [
+    "中式"
+   ],
+   "题材": [
+    "时尚美妆",
+    "历史年代"
+   ],
+   "情绪": [
+    "浪漫心动"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2125209678460420588.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2125209678460420588.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2125209678460420588.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125209678460420588_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125209678460420588_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125209678460420588_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "commercial",
+    "chinese-ink"
+   ],
+   "region": [
+    "chinese"
+   ],
+   "genre": [
+    "fashion-beauty",
+    "historical"
+   ],
+   "mood": [
+    "romantic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2132092081527210334",
+  "title": "持刀少年",
+  "title_en": "Youth With a Blade",
+  "desc": "手绘感的青年人物，宽大外套与运动鞋，持刀而立，淡蓝灰底。",
+  "desc_en": "A hand-painted character with an oversized jacket and sneakers stands holding a blade on a pale blue ground. Bold proportions and rough colouring feel like an illustrator's original.",
+  "creator": "0xInk",
+  "handle": "@0xInk_",
+  "platform": "X",
+  "url": "https://x.com/0xInk_/status/2132092081527210334",
+  "model": "Midjourney V9",
+  "likes": 271,
+  "postedAt": "2026-12-13",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "水彩绘本"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "时尚美妆",
+    "奇幻神话"
+   ],
+   "情绪": [
+    "热血燃"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2132092081527210334.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2132092081527210334.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2132092081527210334.jpg",
+  "tags_en": {
+   "style": [
+    "watercolor-storybook"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "fashion-beauty",
+    "fantasy-myth"
+   ],
+   "mood": [
+    "hype"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2129245249939611938",
+  "title": "字里的世界",
+  "title_en": "The World Within Letters",
+  "desc": "超大衬线单词成为照片窗口，青柠、鹦鹉螺、郁金香和红砖楼从字母里长出来，外缘化为铜版线描。",
+  "desc_en": "Giant serif letters spelling LIME act as a window onto fruit and blossom, fading outward into engraved line art. Vintage editorial typography doubles as composition.",
+  "creator": "kold Coffee",
+  "handle": "@sipteaandcoffee",
+  "platform": "X",
+  "url": "https://x.com/sipteaandcoffee/status/2129245249939611938",
+  "model": "GPT Image 2.6",
+  "prompt": "Prompt — The World Within\nUsing the uploaded photograph, create an exceptionally artistic, conceptual vintage editorial poster in a vertical 3:4 aspect ratio. Combine realistic photography, oversized typography, delicate botanical-style illustrations, and sophisticated vintage color printing into one seamless visual composition.\n01 — Conceptual Interpretation\nCarefully analyze the uploaded photograph and identify its most distinctive subject, emotional atmosphere, visual symbolism, and environmental details.\nChoose one meaningful English word containing approximately 3–7 letters that captures the deeper essence of the photograph, rather than simply describing its subject.\nFor example: BLOOM, STILL, ESCAPE, WONDER, ROOTS, DRIFT, or ECHO.\n02 — Typography as a Photographic Portal\nPlace the selected word across the central area of the poster using enormous uppercase high-contrast Didone serif typography, occupying approximately 85–90% of the canvas width.\nInstead of filling the letters with solid colors, transform their interiors into photographic windows revealing the original environment.\nThe photograph must remain spatially continuous across the letters, as though the typography is a series of openings into another world.\nUse the negative spaces between the letters to create an elegant contrast against the warm ivory paper background.\n03 — Breaking the Boundaries\nAllow the photograph’s most recognizable subject to emerge naturally from inside the typography and extend beyond the letter boundaries into the surrounding negative space.\nCreate a gradual visual transformation across three artistic states:\nInside the letters: authentic, realistic photography with rich environmental details.\nCrossing the letter boundaries: realistic photographic textures combined with fine vintage halftone printing.\nBeyond the typography: delicate hand-drawn engraved illustrations, intricate ink contours, and subtle stippling.\nThe transformation must follow the subject’s natural anatomy, contours, structure, and direction. Never stretch, distort, duplicate, or unnaturally reposition the subject.\nFor example, a real flower may gradually transform into an antique botanical engraving, a bird’s feathers may become delicate ink illustrations, or an architectural structure may dissolve into precise architectural line drawings.\n04 — The Invisible World\nIntroduce subtle illustrated details inspired exclusively by the original photograph, revealing its hidden visual language.\nThese may include delicate botanical structures, feather patterns, water ripples, architectural contours, organic growth lines, or environmental textures.\nArrange these illustrations asymmetrically around the typography, allowing some details to disappear naturally into the surrounding paper.\nDo not introduce unrelated objects or decorative elements.\n05 — Poetic Micro-Typography\nIn the upper-left corner, place a short, original two-line English poem inspired by the emotional atmosphere of the photograph.\nUse a small vintage typewriter font with generous line spacing.\nExample:\nSome worlds are never seen,\nuntil we look beyond the surface.\nNear the bottom, add a discreet editorial annotation consisting of three meaningful words separated by small dots, reflecting the photograph’s conceptual qualities.\nExample: MEMORY · NATURE · TIME\nKeep all text minimal, accurate, and visually subordinate to the main composition.\n06 — Original Photograph Archive\nPlace a small thumbnail of the complete original photograph in the lower-right corner, approximately 14–16% of the canvas width.\nPreserve its original aspect ratio, colors, and composition without cropping.\nSurround it with a thin archival border and add a small monospaced label:\n“FIG. 01 — ORIGINAL”\nMake it resemble a carefully catalogued reference from an antique artist’s visual journal.\n07 — Intelligent Color Palette\nExtract three or four dominant colors directly from the original photograph.\nUse these colors for the photographic interiors, engraved illustrations, halftone dots, and editorial typography.\nMaintain a warm ivory paper background, approximately #F5EFE3.\nAvoid arbitrary colors, oversaturation, artificial neon effects, and modern digital gradients.\n08 — Authentic Vintage Printing\nReproduce the tactile appearance of a beautifully preserved vintage art publication.\nIncorporate:\nFine circular CMYK halftone dots.\nDelicate copperplate-style engravings.\nIntricate cross-hatching and stippling.\nSubtle ink misregistration.\nNatural ink absorption into uncoated paper.\nDense printing dots in shadows and sparse dots in highlights.\nPreserve the realistic photographic quality of the original subject while making the illustrated transformation visually convincing.\n09 — Overall Art Direction\nCombine the aesthetics of Swiss editorial design, antique scientific journals, vintage botanical publications, surrealist photographic typography, and contemporary museum exhibition posters.\nThe composition should feel intellectual, poetic, mysterious, minimal, and collectible.\nMaintain approximately 35–40% clean negative space. Establish a strong visual hierarchy and a seamless relationship between photography, typography, and illustration.\nNo rectangular collage boundaries, artificial cutout edges, unnecessary decorations, excessive text, watermarks, mockups, or multiple poster variations.\nOutput only one exceptionally refined, high-resolution finished poster in a vertical 3:4 aspect ratio.",
+  "promptSource": "正文",
+  "likes": 269,
+  "postedAt": "2026-12-05",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "广告大片"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "美食",
+    "自然风光"
+   ],
+   "情绪": [
+    "温暖治愈"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2129245249939611938.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2129245249939611938.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2129245249939611938.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2129245249939611938_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2129245249939611938_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2129245249939611938_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "commercial"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "food",
+    "nature"
+   ],
+   "mood": [
+    "heartwarming"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2127158745335521478",
+  "title": "五百张里挑出的电影感",
+  "title_en": "Curated Cinematic Film Stills",
+  "desc": "从500张Seedream 5.5出图中筛选的四帧：挡风玻璃外的公路、海边露台、爵士乐手、雾港机甲，去掉AI堆词后的写实镜头感。",
+  "desc_en": "A man in a cowboy hat stands by a desert highway, seen through a dusty windshield. It opens a set of four stills chosen for realistic, unforced cinematography.",
+  "creator": "TomLikesRobots",
+  "handle": "@TomLikesRobots",
+  "platform": "X",
+  "url": "https://x.com/TomLikesRobots/status/2127158745335521478",
+  "model": "Seedream 5.5",
+  "likes": 262,
+  "postedAt": "2026-11-29",
+  "orientation": "landscape",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "日常生活",
+    "旅行城市"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2127158745335521478.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2127158745335521478.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2127158745335521478.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127158745335521478_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127158745335521478_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127158745335521478_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism",
+    "film-retro"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "daily-life",
+    "travel-city"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2127040578806563218",
+  "title": "黑纱王冠",
+  "title_en": "Crowned Queen in Black Veil",
+  "desc": "暗调肖像：戴金冠与黑纱的女子，低照度与细腻皮肤质感，像古典油画。",
+  "desc_en": "A low-key portrait of a freckled woman wearing a gilded crown and dark veil. The restrained light and skin texture recall classical oil painting.",
+  "creator": "DrSadek",
+  "handle": "@DrSadek_",
+  "platform": "X",
+  "url": "https://x.com/DrSadek_/status/2127040578806563218",
+  "model": "Midjourney V8.2",
+  "likes": 261,
+  "postedAt": "2026-11-29",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "奇幻神话",
+    "历史年代"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2127040578806563218.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2127040578806563218.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2127040578806563218.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127040578806563218_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127040578806563218_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2127040578806563218_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "fantasy-myth",
+    "historical"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2131244906295513553",
+  "title": "铁灰海岸的红袍",
+  "title_en": "Iron-Grey Coast Oracle",
+  "desc": "银面圆盘帽女子、悬在荒滩上的飞碟、崖壁上的红衣秋千、海上尖塔拱门与白色跑车，铁灰底上只留一抹红。",
+  "desc_en": "A pale-faced figure in a vast disc hat and jewelled black robes looms against a dark sky. It belongs to a coherent dark surreal world built on near-monochrome restraint.",
+  "creator": "artisin_ai",
+  "handle": "@artisin_ai",
+  "platform": "X",
+  "url": "https://x.com/artisin_ai/status/2131244906295513553",
+  "model": "Midjourney V9",
+  "prompt": "--sref 5382810476",
+  "promptSource": "正文",
+  "likes": 253,
+  "postedAt": "2026-12-11",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "广告大片"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "时尚美妆",
+    "科幻"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2131244906295513553.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2131244906295513553.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2131244906295513553.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2131244906295513553_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2131244906295513553_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2131244906295513553_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "commercial"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "fashion-beauty",
+    "sci-fi"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2117814704240546167",
+  "title": "面具与刀",
+  "title_en": "Masked Swordsman in Streetwear",
+  "desc": "白底上的街头风角色，白面具、长刀与印花卫衣，留白与裁切大胆。",
+  "desc_en": "A streetwear character in a white demon mask and printed sweatshirt draws a sword against a white background. Bold cropping and negative space drive the composition.",
+  "creator": "Timeless",
+  "handle": "@Timeless_aiart",
+  "platform": "X",
+  "url": "https://x.com/Timeless_aiart/status/2117814704240546167",
+  "likes": 247,
+  "postedAt": "2026-11-04",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "日系动漫"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "武侠打斗",
+    "时尚美妆"
+   ],
+   "情绪": [
+    "热血燃"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2117814704240546167.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2117814704240546167.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2117814704240546167.jpg",
+  "tags_en": {
+   "style": [
+    "anime"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "martial-arts-action",
+    "fashion-beauty"
+   ],
+   "mood": [
+    "hype"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2118571264013136299",
+  "title": "蕨叶后的眼睛",
+  "title_en": "Eyes Behind the Ferns",
+  "desc": "白发精灵女孩躲在蕨叶与毒蝇伞之间，纸本边框里的复古绘本插画。",
+  "desc_en": "A white-haired elf child peeks out between fern fronds and mushrooms inside a paper border. The consistent printmaking texture feels like a vintage picture book.",
+  "creator": "Glitter Gal",
+  "handle": "@GlitterPixely",
+  "platform": "X",
+  "url": "https://x.com/GlitterPixely/status/2118571264013136299",
+  "model": "Midjourney",
+  "prompt": "--sref 1393593518",
+  "promptSource": "正文",
+  "likes": 232,
+  "postedAt": "2026-11-06",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "水彩绘本"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "奇幻神话"
+   ],
+   "情绪": [
+    "温暖治愈"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2118571264013136299.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2118571264013136299.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2118571264013136299.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2118571264013136299_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2118571264013136299_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2118571264013136299_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "watercolor-storybook"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "fantasy-myth"
+   ],
+   "mood": [
+    "heartwarming"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2128056014130061623",
+  "title": "狂世之问",
+  "title_en": "Question in a Mad World",
+  "desc": "蝴蝶、玫瑰与骷髅环绕捂脸的少女，竖排日文长句引用楳图一雄《洗礼》的结尾台词，粉绿配色如昭和少女漫画海报。",
+  "desc_en": "Butterflies, roses and skeletons surround a girl covering her face, framed by vertical Japanese text. It resembles a vintage Showa horror manga poster.",
+  "creator": "夜更ケノメリー",
+  "handle": "@YOFUKEnoMARY",
+  "platform": "X",
+  "url": "https://x.com/YOFUKEnoMARY/status/2128056014130061623",
+  "model": "Niji 8",
+  "likes": 227,
+  "postedAt": "2026-12-02",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "日系动漫",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "恐怖"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2128056014130061623.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128056014130061623.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2128056014130061623.jpg",
+  "tags_en": {
+   "style": [
+    "anime",
+    "film-retro"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "horror"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2128796527363793008",
+  "title": "想象世界",
+  "title_en": "Imaginary Worlds Library Dream",
+  "desc": "用 Midjourney 构建的 imaginary worlds 合集：撞色拼贴、少女与花叶、梦境镜头。",
+  "desc_en": "A girl in a lace headdress is seen through a fisheye among towering bookshelves and flowers. Clashing colours build a collage-like dream world.",
+  "creator": "nota",
+  "handle": "@not_a_photo_",
+  "platform": "X",
+  "url": "https://x.com/not_a_photo_/status/2128796527363793008",
+  "model": "Midjourney",
+  "likes": 222,
+  "postedAt": "2026-12-04",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "时尚美妆",
+    "奇幻神话"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2128796527363793008.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128796527363793008.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2128796527363793008.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128796527363793008_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128796527363793008_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128796527363793008_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "film-retro"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "fashion-beauty",
+    "fantasy-myth"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2125476933056217417",
+  "title": "泰姬陵字母海报",
+  "title_en": "Taj Mahal Letter Poster",
+  "desc": "以巨大的字母 T 与泰姬陵建筑素描叠合的建筑艺术海报，橙绿白三色点题。",
+  "desc_en": "A giant letter T frames an architectural sketch of the Taj Mahal in orange, green and white. Fine typography completes the editorial heritage poster.",
+  "creator": "Kami AI",
+  "handle": "@Aiwithkami",
+  "platform": "X",
+  "url": "https://x.com/Aiwithkami/status/2125476933056217417",
+  "model": "GPT Image 2.6",
+  "likes": 215,
+  "postedAt": "2026-11-25",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "广告大片"
+   ],
+   "地域氛围": [
+    "其他地域"
+   ],
+   "题材": [
+    "旅行城市",
+    "历史年代"
+   ],
+   "情绪": [
+    "史诗壮阔"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2125476933056217417.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2125476933056217417.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2125476933056217417.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125476933056217417_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125476933056217417_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125476933056217417_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "commercial"
+   ],
+   "region": [
+    "other-region"
+   ],
+   "genre": [
+    "travel-city",
+    "historical"
+   ],
+   "mood": [
+    "epic"
+   ]
+  }
+ },
+ {
+  "id": "x-2135390209630150912",
+  "title": "撞色少女",
+  "title_en": "Clashing-Colour Pop Girl",
+  "desc": "戴彩色圆镜的少女在网点、棋盘格、同心圆之间快切变色，像会动的海报。",
+  "desc_en": "A girl in round tinted glasses cuts rapidly between halftone dots, checkerboards and concentric rings. A vertical music short that moves like an animated poster.",
+  "creator": "SEIIIRU😈AIを使う映像クリエイター",
+  "handle": "@seiiiiiiiiiiru",
+  "platform": "X",
+  "url": "https://x.com/seiiiiiiiiiiru/status/2135390209630150912",
+  "model": "Kling 4.5",
+  "likes": 206,
+  "postedAt": "2026-12-22",
+  "orientation": "portrait",
+  "duration": 30.2,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2135390209630150912.mp4",
+  "tags": {
+   "画风": [
+    "日系动漫"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "音乐舞蹈",
+    "时尚美妆"
+   ],
+   "情绪": [
+    "轻松欢快",
+    "热血燃"
+   ],
+   "镜头技法": [
+    "多镜头剪辑",
+    "卡点节奏",
+    "角色一致性"
+   ],
+   "用途": [
+    "MV"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2135390209630150912.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2135390209630150912.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2135390209630150912.jpg",
+  "tags_en": {
+   "style": [
+    "anime"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "music-dance",
+    "fashion-beauty"
+   ],
+   "mood": [
+    "lighthearted",
+    "hype"
+   ],
+   "technique": [
+    "multi-shot",
+    "beat-sync",
+    "character-consistency"
+   ],
+   "use": [
+    "music-video"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2122306449598795786",
+  "title": "港口摄影手册",
+  "title_en": "Harbor Photography Editorial Poster",
+  "desc": "雾中港口的摄影原图配同景的包豪斯式几何插画，米色纸张、打字机标注与三色色卡，像一页复古摄影期刊。",
+  "desc_en": "A foggy harbor photograph is paired with a geometric, Bauhaus-style illustration of the same scene. Cream paper, typewriter labels and colour swatches make it read like a vintage photo journal.",
+  "creator": "Taaruk",
+  "handle": "@Taaruk_",
+  "platform": "X",
+  "url": "https://x.com/Taaruk_/status/2122306449598795786",
+  "model": "GPT Image 2",
+  "prompt": "Transform the uploaded reference photograph into a sophisticated vintage editorial photography poster, following the exact visual aesthetic of the provided examples.\nCreate a vertical 2:3 split-layout composition. Place the original photograph in the upper half, preserving its original colors, subject, camera angle, perspective, framing, and details. In the lower half, recreate the exact same scene as a minimalist, geometric, vintage-inspired 2D illustration.\nUse a refined Swiss graphic design and Bauhaus-inspired editorial aesthetic. Apply a muted, earthy color palette featuring warm beige, cream, charcoal black, dusty grey, muted blue-grey, and subtle brown tones. Simplify the subjects and surroundings into clean geometric shapes, bold silhouettes, angular forms, and flat color blocks while maintaining the original scene's composition and recognizable details.\nAdd a subtle aged paper texture, fine grain, distressed vintage print effects, and slightly faded ink. Incorporate delicate graphic design elements such as thin circular arcs, vertical and horizontal alignment guides, intersecting lines, dotted lines, small square markers, and minimal geometric grids around the illustrated scene.\nInclude small editorial typography in a typewriter-style font, with a numbered photographic series label in the upper-left corner of the illustrated section. Add a sequence number in the bottom-right corner and a minimal three-color palette swatch along the lower-left edge.\nMaintain generous negative space, precise alignment, balanced proportions, and an elegant museum-quality art direction.\nIMPORTANT: Preserve the original photograph in the upper section without changing the scene. The lower illustration must represent the exact same photograph, including the same subjects, positions, perspective, architecture, objects, and background. Do not introduce new elements or change the original composition.\nOverall aesthetic: vintage photography journal, Swiss editorial graphic design, minimalist architectural illustration, retro art direction, sophisticated print design, and timeless visual storytelling. High resolution, crisp details, vertical poster format.",
+  "promptSource": "正文",
+  "likes": 205,
+  "postedAt": "2026-11-16",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "广告大片",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "旅行城市"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2122306449598795786.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2122306449598795786.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2122306449598795786.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2122306449598795786_2.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "commercial",
+    "film-retro"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "travel-city"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "x-2127983121413153044",
+  "title": "小画家与巨画布",
+  "title_en": "Tiny Painter, Giant Studio",
+  "desc": "戴圆框眼镜的2D手绘小女孩提着画笔，在巨大的颜料瓶和画室里攀爬作画，微缩尺度与景深很讨喜。",
+  "desc_en": "A small hand-drawn girl with a paint bucket climbs giant bottles and supplies in a realistic art studio. The blend of 2D character and shallow-focus miniature world is charming.",
+  "creator": "AIwithkhan",
+  "handle": "@AIwithkhan",
+  "platform": "X",
+  "url": "https://x.com/AIwithkhan/status/2127983121413153044",
+  "model": "Seedance 2.5",
+  "likes": 199,
+  "postedAt": "2026-12-02",
+  "orientation": "landscape",
+  "duration": 30.2,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2127983121413153044.mp4",
+  "tags": {
+   "画风": [
+    "3D卡通"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "奇幻神话",
+    "日常生活"
+   ],
+   "情绪": [
+    "轻松欢快",
+    "温暖治愈"
+   ],
+   "镜头技法": [
+    "多镜头剪辑",
+    "角色一致性"
+   ],
+   "用途": [
+    "叙事短片"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2127983121413153044.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2127983121413153044.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2127983121413153044.jpg",
+  "tags_en": {
+   "style": [
+    "3d-cartoon"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "fantasy-myth",
+    "daily-life"
+   ],
+   "mood": [
+    "lighthearted",
+    "heartwarming"
+   ],
+   "technique": [
+    "multi-shot",
+    "character-consistency"
+   ],
+   "use": [
+    "short-film"
+   ]
+  }
+ },
+ {
+  "id": "web-2132558668512264470",
+  "title": "未干的锦鲤",
+  "title_en": "Koi in Wet Ink",
+  "desc": "宣纸上的红黑锦鲤只要墨水未干就在水滴里游动，水滴能相融，笔一收又变回画。",
+  "desc_en": "Painted koi swim inside water droplets while the ink is still wet, then settle back into a picture. Refraction and brushwork make a delicate interactive idea.",
+  "creator": "Mohamed",
+  "handle": "@zavrenn",
+  "platform": "X",
+  "url": "https://x.com/zavrenn/status/2132558668512264470",
+  "model": "GPT-6.3 Astra",
+  "likes": 188,
+  "postedAt": "2026-12-14",
+  "orientation": "landscape",
+  "duration": 17.0,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/web-2132558668512264470.mp4",
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "国风水墨"
+   ],
+   "地域氛围": [
+    "中式"
+   ],
+   "题材": [
+    "宠物动物"
+   ],
+   "情绪": [
+    "温暖治愈"
+   ]
+  },
+  "medium": "web",
+  "made_with": "GPT-6.3 Astra",
+  "stack": [
+   "three.js"
+  ],
+  "live_url": "https://wet-ink.zavrenn.workers.dev",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/web-2132558668512264470.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/web-2132558668512264470.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/web-2132558668512264470.jpg",
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "chinese-ink"
+   ],
+   "region": [
+    "chinese"
+   ],
+   "genre": [
+    "animals"
+   ],
+   "mood": [
+    "heartwarming"
+   ]
+  }
+ },
+ {
+  "id": "x-2132875121543037165",
+  "title": "鲤跃龙门水墨",
+  "title_en": "Ink Carp Leaps Dragon Gate",
+  "desc": "一条锦鲤在水墨山水间逆瀑而上，一镜到底化作墨龙，全程黑白水墨晕染，无一次切镜。",
+  "desc_en": "A carp fights upstream through an ink-wash landscape and turns into an ink dragon in one unbroken take. The brushwork stays consistent throughout.",
+  "creator": "AI_with_Antonio",
+  "handle": "@AI_with_Antonio",
+  "platform": "X",
+  "url": "https://x.com/AI_with_Antonio/status/2132875121543037165",
+  "model": "Kling 4.5 Preview",
+  "likes": 181,
+  "postedAt": "2026-12-15",
+  "orientation": "landscape",
+  "duration": 45.1,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2132875121543037165.mp4",
+  "tags": {
+   "画风": [
+    "国风水墨"
+   ],
+   "地域氛围": [
+    "中式"
+   ],
+   "题材": [
+    "奇幻神话",
+    "宠物动物"
+   ],
+   "情绪": [
+    "史诗壮阔"
+   ],
+   "镜头技法": [
+    "一镜到底",
+    "变身转场"
+   ],
+   "用途": [
+    "叙事短片"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2132875121543037165.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2132875121543037165.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2132875121543037165.jpg",
+  "tags_en": {
+   "style": [
+    "chinese-ink"
+   ],
+   "region": [
+    "chinese"
+   ],
+   "genre": [
+    "fantasy-myth",
+    "animals"
+   ],
+   "mood": [
+    "epic"
+   ],
+   "technique": [
+    "one-take",
+    "transformation-transition"
+   ],
+   "use": [
+    "short-film"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2133946873945940339",
+  "title": "多眼天使像",
+  "title_en": "The Uncanny Angel",
+  "desc": "古典肖像构图里的白袍天使，头上长出触角、成簇的蓝眼和兽首。",
+  "desc_en": "A pale angel with vivid blue eyes folds their arms in a classical portrait setup, wings sprouting from the head and back. Oil-painting light makes it both solemn and strange.",
+  "creator": "Tatiana Tsiguleva",
+  "handle": "@ciguleva",
+  "platform": "X",
+  "url": "https://x.com/ciguleva/status/2133946873945940339",
+  "model": "Midjourney V9",
+  "likes": 179,
+  "postedAt": "2026-12-18",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感",
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "奇幻神话"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2133946873945940339.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2133946873945940339.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2133946873945940339.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2133946873945940339_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2133946873945940339_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2133946873945940339_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism",
+    "surreal-dream"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "fantasy-myth"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2122922665958899970",
+  "title": "几何里的春天",
+  "title_en": "Spring in Geometry",
+  "desc": "蓝花楹下的花店、抱羊的少女、山谷里的行人，被裁进圆与斜面构成的复古编号版画。",
+  "desc_en": "A blue cafe storefront under a blooming jacaranda is framed by circles and slanted blocks in a numbered retro print. Photo, geometry and paper texture combine with restraint.",
+  "creator": "Ziha",
+  "handle": "@Ziha_ai",
+  "platform": "X",
+  "url": "https://x.com/Ziha_ai/status/2122922665958899970",
+  "model": "GPT Image 2.6",
+  "prompt": "1Transform the uploaded photograph into a standalone, premium-quality 2:3 vertical design poster. The illustration presents an abstract visual symbol derived from the essence of the photographed subject.\n\nMake it in slightly light color palette\n\nAbstract Visual Identity\n\nExtract the photograph's essential visual identity: the subject's silhouette, structure, posture, and narrative relationships. Do not reproduce the entire object literally. Instead, distill these characteristics into a recognizable abstract visual symbol.\n\nUse geometric deconstruction, modular forms, linear structures, negative space, and symbolic abstraction to create a distinctive visual identity, similar to a core symbol found in high-end branding and experimental design systems.\n\nFocus on the subject's defining character rather than intricate details. Ensure the minimal graphic remains conceptually recognizable and connected to the original photograph.\n\nVisual Direction:\n\nPost-digital graphic design\n\nDeconstructed Swiss design\n\nGenerative symbol systems\n\nDiagrammatic abstraction\n\nIncorporate geometric modules, fine lines, curved trajectories, grids, micro-symbols, numbering systems, and abstract nodes to construct a cohesive visual language.\n\nExplore the tension between:\n\nOrder × Error\n\nPrecision × Handmade Imperfection\n\nDigital × Analog\n\nRationality × Emotion\n\nAchieve strong visual recognition with minimal elements. Avoid unnecessary complexity.\n\nComposition & Layout\n\nMaintain an extremely restrained composition. The abstract symbol should be the sole visual focal point, positioned centrally or slightly off-center, surrounded by generous negative space.\n\nAvoid multiple decorative icons or infographic-style layouts.\n\nThe overall aesthetic should reference the visual identities of contemporary art institutions, architecture studios, experimental creative labels, and premium design brands.\n\nTypography & Micro-Details\n\nTypography should function only as a supporting system component, never as a dominant headline.\n\nOptional elements include:\n\nSmall index numbers\n\nMinimal alphabetic codes\n\nShort descriptive phrases\n\nSubtle annotations connected to the symbol\n\nUse refined, understated typography inspired by archival systems, experimental publications, and technical documentation.\n\nColor System\n\nExtract the photograph's signature colors and reinterpret them as a cohesive brand color palette.\n\nIntroduce a limited number of high-recognition accent colors as functional visual codes, such as:\n\nTeal\n\nBlue\n\nMagenta\n\nOrange\n\nBalance these with off-white, warm white, and neutral gray backgrounds.\n\nColors should serve as functional identifiers rather than decoration. Avoid chaotic palettes, cheap neon aesthetics, and generic commercial gradients.\n\nMaterial & Print Texture\n\nIntegrate subtle physical imperfections and analog printing characteristics, including:\n\nXerox texture\n\nRisograph grain\n\nPrint registration errors\n\nScanner noise\n\nSubtle paper texture\n\nIntroduce delicate print misalignment, grain, scanning artifacts, and imperfect edges to give the digital symbols the tactile quality of physical printed matter.\n\nFinal Art Direction\n\nThe final result should extract an independent and self-contained visual DNA from the original photograph.\n\nCreate a refined, minimal, and culturally evocative abstract logo that communicates a strong identity through carefully controlled geometry, negative space, and a sophisticated visual system.\n\nThe final poster should feel like a collectible piece of experimental graphic design from a contemporary art institution or independent design publication.\n\nMake it quality for the frame printing 50x70 centimeters",
+  "promptSource": "正文",
+  "likes": 178,
+  "postedAt": "2026-11-18",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "水彩绘本"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "旅行城市"
+   ],
+   "情绪": [
+    "温暖治愈"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2122922665958899970.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2122922665958899970.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2122922665958899970.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2122922665958899970_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2122922665958899970_3.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "watercolor-storybook"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "travel-city"
+   ],
+   "mood": [
+    "heartwarming"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2132812939229122926",
+  "title": "海面上的织物",
+  "title_en": "The Rolled-Up Pool",
+  "desc": "俯拍的沙滩像被卷起的织物，海浪是纹理，人物渺小。",
+  "desc_en": "Seen from above, a swimming pool lies on pink sand with its edge curled like fabric, while a swimmer and two small figures move across it. The warped scale and material make a simple surreal composition.",
+  "creator": "umesh_ai",
+  "handle": "@umesh_ai",
+  "platform": "X",
+  "url": "https://x.com/umesh_ai/status/2132812939229122926",
+  "model": "Midjourney V9",
+  "prompt": "[PROMPT] --chaos 30 --ar 3:5 --raw --sref 1165771804 --profile hfugbn2 --stylize 800 --hd --v 9",
+  "promptSource": "正文",
+  "likes": 177,
+  "postedAt": "2026-12-15",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "运动极限",
+    "自然风光"
+   ],
+   "情绪": [
+    "轻松欢快"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2132812939229122926.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2132812939229122926.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2132812939229122926.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132812939229122926_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132812939229122926_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2132812939229122926_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "sports-extreme",
+    "nature"
+   ],
+   "mood": [
+    "lighthearted"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2124954652160426429",
+  "title": "光影织物",
+  "title_en": "Light-Woven Silhouettes",
+  "desc": "把斑驳光点投在人脸、剪影与纱裙上的一组暗调人像，只靠光斑纹理讲故事。",
+  "desc_en": "A woman's silhouette stands against a wall of dappled light points. The dark series tells its story through patterns of light on faces, bodies and fabric.",
+  "creator": "techbimbo",
+  "handle": "@jameygannon",
+  "platform": "X",
+  "url": "https://x.com/jameygannon/status/2124954652160426429",
+  "model": "Midjourney",
+  "likes": 174,
+  "postedAt": "2026-11-23",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "写实电影感",
+    "广告大片"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "时尚美妆"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2124954652160426429.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2124954652160426429.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2124954652160426429.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124954652160426429_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124954652160426429_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124954652160426429_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "cinematic-realism",
+    "commercial"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "fashion-beauty"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "x-2128170955466006798",
+  "title": "星河里的战士",
+  "title_en": "Warrior Across the Stars",
+  "desc": "银发战士掠过废墟、撕开传送门、在拱廊中与黑影交手的特效集锦。",
+  "desc_en": "A silver-haired warrior races over ruins, tears open portals and fights shadowy foes in vaulted halls. The effects reel is dense with particles, light and fluid camera moves.",
+  "creator": "Leo",
+  "handle": "@aiwithleo1",
+  "platform": "X",
+  "url": "https://x.com/aiwithleo1/status/2128170955466006798",
+  "model": "Seedance 2.5",
+  "likes": 161,
+  "postedAt": "2026-12-02",
+  "orientation": "landscape",
+  "duration": 50.1,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2128170955466006798.mp4",
+  "tags": {
+   "画风": [
+    "游戏CG",
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "科幻",
+    "武侠打斗"
+   ],
+   "情绪": [
+    "热血燃",
+    "紧张刺激"
+   ],
+   "镜头技法": [
+    "多镜头剪辑"
+   ],
+   "用途": [
+    "预告片"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2128170955466006798.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2128170955466006798.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2128170955466006798.jpg",
+  "tags_en": {
+   "style": [
+    "game-cg",
+    "cinematic-realism"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "sci-fi",
+    "martial-arts-action"
+   ],
+   "mood": [
+    "hype",
+    "tense"
+   ],
+   "technique": [
+    "multi-shot"
+   ],
+   "use": [
+    "trailer"
+   ]
+  }
+ },
+ {
+  "id": "x-2118324800305111137",
+  "title": "一步入秋",
+  "title_en": "One Step Into Autumn",
+  "desc": "白色浮雕纸艺世界里，红狐每踏一步，金光扩散，把树与浪染成琥珀秋色。",
+  "desc_en": "A red fox walks through a white paper-relief world, and golden light spreads from each step to turn trees and waves amber. A clean single-shot concept.",
+  "creator": "Viki",
+  "handle": "@churvikv",
+  "platform": "X",
+  "url": "https://x.com/churvikv/status/2118324800305111137",
+  "model": "Seedance 2.0",
+  "prompt": "3D paper cut art style, layered paper sculpture aesthetic, volumetric cotton-wool and felted-fibre texture with soft fluffy wisps along every cut edge. Ivory-white sculpted relief world: a large blossom-covered paper tree at the upper left, a small sculpted blossom tree at the right edge, carved paper waves flowing across the foreground, scattered paper flowers and pale rocks, all in cream and pale grey. A single red fox sits on a white paper rock at the left of the frame. The fox lifts its head, rises onto its paws and begins to walk to the right along the sculpted ledge. The instant its first paw touches the paper ground, warm golden light ignites beneath the paws and bursts outward as a smooth expanding ring, pouring golden light into the carved grooves of the relief, golden sparks and glowing dust lifting from the ground. Where the light passes, the ivory paper takes colour: the carved waves deepen into amber and russet, blossoms turn from white to autumn orange, gold and warm crimson, trunks warm to caramel, and real autumn leaves detach from the paper branches and drift slowly down, fluttering. The colour spreads as a wave travelling left to right behind the walking fox, and the last ivory corner at the right edge turns gold as it goes. Camera tracks slowly right with the fox, gentle parallax between sculpted layers, warm autumn palette against ivory, cinematic lighting, smooth magical motion",
+  "promptSource": "正文",
+  "likes": 159,
+  "postedAt": "2026-11-05",
+  "orientation": "landscape",
+  "duration": 10.1,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2118324800305111137.mp4",
+  "tags": {
+   "画风": [
+    "3D卡通",
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "宠物动物",
+    "自然风光"
+   ],
+   "情绪": [
+    "温暖治愈"
+   ],
+   "镜头技法": [
+    "一镜到底"
+   ],
+   "用途": [
+    "叙事短片"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2118324800305111137.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2118324800305111137.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2118324800305111137.jpg",
+  "tags_en": {
+   "style": [
+    "3d-cartoon",
+    "surreal-dream"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "animals",
+    "nature"
+   ],
+   "mood": [
+    "heartwarming"
+   ],
+   "technique": [
+    "one-take"
+   ],
+   "use": [
+    "short-film"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2131873164624118072",
+  "title": "台阶与猫",
+  "title_en": "Girl and Cat on Steps",
+  "desc": "日系清冷的台阶，女孩背手而立，脚边蹲着一只猫，冬日光线。",
+  "desc_en": "A young woman stands with her hands behind her back on an outdoor stairway while a cat sits behind her. Cool winter light gives it the feel of a Japanese film still.",
+  "creator": "rahen",
+  "handle": "@rahen",
+  "platform": "X",
+  "url": "https://x.com/rahen/status/2131873164624118072",
+  "model": "Midjourney V9",
+  "likes": 158,
+  "postedAt": "2026-12-12",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "爱情青春",
+    "宠物动物"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2131873164624118072.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2131873164624118072.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2131873164624118072.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2131873164624118072_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2131873164624118072_3.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "cinematic-realism"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "romance-youth",
+    "animals"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2134005155230294454",
+  "title": "浮世绘妖兽",
+  "title_en": "Woodblock Demon Broadsheet",
+  "desc": "米白纸面上的日式木刻风妖兽，配汉字与印章的排版，橙黑配色。",
+  "desc_en": "A horned, flaming demon swings a spiked blade across a cream page in Japanese woodblock style. Vertical text and red seals complete the look of an antique poster.",
+  "creator": "ibexdream",
+  "handle": "@ibexdream",
+  "platform": "X",
+  "url": "https://x.com/ibexdream/status/2134005155230294454",
+  "model": "Midjourney V9",
+  "prompt": "--sref 1125220488 4775853 --p 2sigogx --s 290 --hd --v 9",
+  "promptSource": "正文",
+  "likes": 158,
+  "postedAt": "2026-12-18",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "国风水墨"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "奇幻神话"
+   ],
+   "情绪": [
+    "紧张刺激",
+    "史诗壮阔"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2134005155230294454.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2134005155230294454.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2134005155230294454.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134005155230294454_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134005155230294454_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134005155230294454_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "chinese-ink"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "fantasy-myth"
+   ],
+   "mood": [
+    "tense",
+    "epic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2128083688219181061",
+  "title": "墨绿雾中的速度",
+  "title_en": "Speed in Green Fog",
+  "desc": "浓雾里甩尾的车、带球奔跑的球员、条纹衫的少年、飞驰而过的湖边小屋，全部浸在墨绿与动态模糊里。",
+  "desc_en": "A dark car drifts through snow and thick green haze, smeared by motion blur. The single-tone palette gives it the feel of a film snapshot.",
+  "creator": "Umesh",
+  "handle": "@umesh_ai",
+  "platform": "X",
+  "url": "https://x.com/umesh_ai/status/2128083688219181061",
+  "model": "Midjourney",
+  "prompt": "--sref 231132137",
+  "promptSource": "正文",
+  "likes": 148,
+  "postedAt": "2026-12-02",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "汽车",
+    "运动极限"
+   ],
+   "情绪": [
+    "紧张刺激",
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2128083688219181061.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128083688219181061.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2128083688219181061.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128083688219181061_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128083688219181061_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128083688219181061_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "cinematic-realism"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "automotive",
+    "sports-extreme"
+   ],
+   "mood": [
+    "tense",
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2134374858654118351",
+  "title": "运动三定律",
+  "title_en": "Laws of Motion",
+  "desc": "深蓝复古科普书封面，液态金属手、机械手托银球，配牛顿定律的衬线与铬字标题。",
+  "desc_en": "A liquid-chrome hand pushes a row of metal spheres on a deep blue retro science cover. Chrome lettering and print grain complete the layout.",
+  "creator": "Tatiana Tsiguleva",
+  "handle": "@ciguleva",
+  "platform": "X",
+  "url": "https://x.com/ciguleva/status/2134374858654118351",
+  "model": "Midjourney V9",
+  "likes": 145,
+  "postedAt": "2026-12-19",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "广告大片"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "科幻"
+   ],
+   "情绪": [
+    "史诗壮阔"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2134374858654118351.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2134374858654118351.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2134374858654118351.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134374858654118351_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134374858654118351_3.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "commercial"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "sci-fi"
+   ],
+   "mood": [
+    "epic"
+   ]
+  }
+ },
+ {
+  "id": "x-2135942197363253647",
+  "title": "宋韵驼铃",
+  "title_en": "Song Dynasty Desert Bells",
+  "desc": "宋式仕女的特写与西域沙丘驼队交替，黄沙漫道、驼铃悠远，色调是干净的米黄。",
+  "desc_en": "Close portraits of a Song-style court lady interweave with camel caravans crossing desert dunes. A clean sandy palette and careful costume design hold throughout.",
+  "creator": "PixelAigc",
+  "handle": "@PixelAigc",
+  "platform": "X",
+  "url": "https://x.com/PixelAigc/status/2135942197363253647",
+  "model": "Midjourney + MiniMax Hailuo",
+  "likes": 144,
+  "postedAt": "2026-12-24",
+  "orientation": "landscape",
+  "duration": 32.4,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2135942197363253647.mp4",
+  "tags": {
+   "画风": [
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "中式"
+   ],
+   "题材": [
+    "历史年代",
+    "旅行城市"
+   ],
+   "情绪": [
+    "史诗壮阔"
+   ],
+   "镜头技法": [
+    "多镜头剪辑"
+   ],
+   "用途": [
+    "MV"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2135942197363253647.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2135942197363253647.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2135942197363253647.jpg",
+  "tags_en": {
+   "style": [
+    "cinematic-realism"
+   ],
+   "region": [
+    "chinese"
+   ],
+   "genre": [
+    "historical",
+    "travel-city"
+   ],
+   "mood": [
+    "epic"
+   ],
+   "technique": [
+    "multi-shot"
+   ],
+   "use": [
+    "music-video"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2124593764513579427",
+  "title": "战后的记忆",
+  "title_en": "Memories of Postwar Japan",
+  "desc": "作者看完电影《肉体の門》后以战时与战后的记忆为题创作，抽烟的女子穿着色彩斑斓的和服，背景是破败铁皮屋。",
+  "desc_en": "A young woman in an iridescent dress smokes among rusted tin shacks. The painterly work sets vivid colour against postwar ruin.",
+  "creator": "Risa",
+  "handle": "@kantakanta1233",
+  "platform": "X",
+  "url": "https://x.com/kantakanta1233/status/2124593764513579427",
+  "likes": 138,
+  "postedAt": "2026-11-22",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "日系动漫"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "历史年代"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2124593764513579427.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2124593764513579427.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2124593764513579427.jpg",
+  "tags_en": {
+   "style": [
+    "anime"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "historical"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2126823362777506136",
+  "title": "怪异 sref",
+  "title_en": "Uncanny Seventies Family Photos",
+  "desc": "七十年代老照片质感的怪诞场景：巨型发髻的孩子、兔头人、荒原上的蘑菇云。",
+  "desc_en": "A scowling child with an enormous beehive hairdo poses in a dim living room. Grainy vintage textures make the absurd world feel like found photographs.",
+  "creator": "G. Kim",
+  "handle": "@artisin_ai",
+  "platform": "X",
+  "url": "https://x.com/artisin_ai/status/2126823362777506136",
+  "model": "Midjourney",
+  "prompt": "--sref 4089115592",
+  "promptSource": "正文",
+  "likes": 129,
+  "postedAt": "2026-11-28",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "日常生活",
+    "喜剧搞笑"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2126823362777506136.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2126823362777506136.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2126823362777506136.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126823362777506136_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126823362777506136_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2126823362777506136_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "film-retro"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "daily-life",
+    "comedy"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "x-2135913414598038008",
+  "title": "第九件圣遗物",
+  "title_en": "The Ninth Relic",
+  "desc": "石殿里持长枪的白发治疗师与机械拳少女联手对付巨像，花瓣与石屑齐飞，带日英字幕对白。",
+  "desc_en": "A white-haired spear wielder and a girl with mechanical fists team up against a giant in a stone temple. Painterly anime rendering and bilingual dialogue subtitles keep a steady rhythm.",
+  "creator": "Timeless",
+  "handle": "@Timeless_aiart",
+  "platform": "X",
+  "url": "https://x.com/Timeless_aiart/status/2135913414598038008",
+  "model": "Kling 4.5",
+  "likes": 123,
+  "postedAt": "2026-12-24",
+  "orientation": "landscape",
+  "duration": 45.0,
+  "video_url": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/videos/x-2135913414598038008.mp4",
+  "tags": {
+   "画风": [
+    "日系动漫"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "奇幻神话",
+    "武侠打斗"
+   ],
+   "情绪": [
+    "热血燃"
+   ],
+   "镜头技法": [
+    "多镜头剪辑",
+    "对白口型",
+    "角色一致性"
+   ],
+   "用途": [
+    "叙事短片"
+   ]
+  },
+  "medium": "video",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/x-2135913414598038008.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/x-2135913414598038008.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/x-2135913414598038008.jpg",
+  "tags_en": {
+   "style": [
+    "anime"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "fantasy-myth",
+    "martial-arts-action"
+   ],
+   "mood": [
+    "hype"
+   ],
+   "technique": [
+    "multi-shot",
+    "dialogue-lipsync",
+    "character-consistency"
+   ],
+   "use": [
+    "short-film"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2124051199922168054",
+  "title": "长腿角色设计",
+  "title_en": "Long-Legged Character Design",
+  "desc": "夸张比例的时装角色：细长腿配厚重靴子，平涂色块与留白干净利落，像概念设计稿。",
+  "desc_en": "A stylised character with exaggerated long legs, a patched long coat and heavy boots on a plain background. Flat colour blocks and a clean silhouette give it the feel of a concept sheet.",
+  "creator": "Amira Zairi",
+  "handle": "@azed_ai",
+  "platform": "X",
+  "url": "https://x.com/azed_ai/status/2124051199922168054",
+  "likes": 115,
+  "postedAt": "2026-11-21",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "3D卡通"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "奇幻神话",
+    "时尚美妆"
+   ],
+   "情绪": [
+    "轻松欢快"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2124051199922168054.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2124051199922168054.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2124051199922168054.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124051199922168054_2.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "3d-cartoon"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "fantasy-myth",
+    "fashion-beauty"
+   ],
+   "mood": [
+    "lighthearted"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2122284153567924407",
+  "title": "画框里的红杉",
+  "title_en": "Redwoods Breaking the Frame",
+  "desc": "把相框里的红杉林照片做成立体破框效果，树干从画面中伸出，视角向上仰望。",
+  "desc_en": "Redwood trunks burst out of a picture frame on a wall as the view looks up into the canopy. The trompe-l'oeil effect makes a photograph feel three-dimensional.",
+  "creator": "Saul Goodman",
+  "handle": "@Goodmanprotocol",
+  "platform": "X",
+  "url": "https://x.com/Goodmanprotocol/status/2122284153567924407",
+  "model": "GPT Image 2.6",
+  "likes": 113,
+  "postedAt": "2026-11-16",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "自然风光"
+   ],
+   "情绪": [
+    "史诗壮阔"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2122284153567924407.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2122284153567924407.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2122284153567924407.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2122284153567924407_2.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "nature"
+   ],
+   "mood": [
+    "epic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2134623348382372210",
+  "title": "不洁解剖学",
+  "title_en": "Unclean Anatomy",
+  "desc": "红色光刺从头部炸开、脊背长出节肢状黑影、白头罩下只露一只红眼。",
+  "desc_en": "Red spikes burst from a black head above a studded spine-like back. The red, black and pale palette with coarse print grain creates a body-horror aesthetic.",
+  "creator": "MAZE",
+  "handle": "@remvze",
+  "platform": "X",
+  "url": "https://x.com/remvze/status/2134623348382372210",
+  "model": "Midjourney V9",
+  "likes": 111,
+  "postedAt": "2026-12-20",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "恐怖"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2134623348382372210.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2134623348382372210.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2134623348382372210.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134623348382372210_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134623348382372210_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134623348382372210_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "film-retro"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "horror"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2129222257214148830",
+  "title": "暗绿白花",
+  "title_en": "White Blooms in Dark Green",
+  "desc": "深绿背景里几朵白花带柔焦，像静物摄影。",
+  "desc_en": "Dewy white flowers float in soft focus against a deep green background. The quiet tones and gentle blur read like a film still life.",
+  "creator": "umesh_ai",
+  "handle": "@umesh_ai",
+  "platform": "X",
+  "url": "https://x.com/umesh_ai/status/2129222257214148830",
+  "model": "Midjourney",
+  "prompt": "--sref 231132137",
+  "promptSource": "正文",
+  "likes": 110,
+  "postedAt": "2026-12-05",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "自然风光"
+   ],
+   "情绪": [
+    "温暖治愈",
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2129222257214148830.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2129222257214148830.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2129222257214148830.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2129222257214148830_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2129222257214148830_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2129222257214148830_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "cinematic-realism"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "nature"
+   ],
+   "mood": [
+    "heartwarming",
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2134755596326814177",
+  "title": "粉蓝暮色胶片",
+  "title_en": "Pink-Blue Dusk Film",
+  "desc": "门框里相对的两人、叼烟的粉衬衫男人、夜雾原野上的红灯、被粉光扫过的双眼。",
+  "desc_en": "Two similar figures face each other in a dim doorway lit by pink strips and a blue backdrop, one smoking. Low-light grain makes it feel like an indie film still.",
+  "creator": "Julie W.",
+  "handle": "@juliewdesign_",
+  "platform": "X",
+  "url": "https://x.com/juliewdesign_/status/2134755596326814177",
+  "model": "Midjourney V9",
+  "likes": 106,
+  "postedAt": "2026-12-20",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "写实电影感"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "爱情青春"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2134755596326814177.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2134755596326814177.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2134755596326814177.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134755596326814177_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134755596326814177_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2134755596326814177_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "cinematic-realism"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "romance-youth"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2128144184699916562",
+  "title": "亵渎",
+  "title_en": "Sacrilege Jewelry Close-Up",
+  "desc": "十字架珠宝贴在脸上、红色教堂般的纱幕，高饱和的宗教符号时尚大片。",
+  "desc_en": "A jewelled crucifix and gem tears rest on a face with glossy open lips. Saturated colour and religious symbols create a provocative magazine-cover tension.",
+  "creator": "Keskin",
+  "handle": "@craftian_keskin",
+  "platform": "X",
+  "url": "https://x.com/craftian_keskin/status/2128144184699916562",
+  "model": "Midjourney",
+  "prompt": "--sref 2561744606",
+  "promptSource": "正文",
+  "likes": 105,
+  "postedAt": "2026-12-02",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "广告大片"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "时尚美妆"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2128144184699916562.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128144184699916562.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2128144184699916562.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128144184699916562_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128144184699916562_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128144184699916562_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "commercial"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "fashion-beauty"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2124192505466061291",
+  "title": "七十年代水粉",
+  "title_en": "Seventies Gouache Fashion Portrait",
+  "desc": "复古编辑插画与表现性水粉笔触的结合，大墨镜、哑光低饱和色，笔触清晰可见，像七十年代杂志插图。",
+  "desc_en": "A retro editorial illustration of a woman with an afro and large sunglasses, painted in visible gouache strokes. Muted colours recall a 1970s magazine.",
+  "creator": "OscarAI",
+  "handle": "@Artedeingenio",
+  "platform": "X",
+  "url": "https://x.com/Artedeingenio/status/2124192505466061291",
+  "model": "Midjourney",
+  "prompt": "--sref 1454265527",
+  "promptSource": "正文",
+  "likes": 103,
+  "postedAt": "2026-11-21",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "水彩绘本"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "时尚美妆"
+   ],
+   "情绪": [
+    "轻松欢快"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2124192505466061291.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2124192505466061291.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2124192505466061291.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124192505466061291_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124192505466061291_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124192505466061291_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "watercolor-storybook"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "fashion-beauty"
+   ],
+   "mood": [
+    "lighthearted"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2125134004424962458",
+  "title": "复古墨线动漫",
+  "title_en": "Retro Ink-Line Anime Portrait",
+  "desc": "手绘墨线加粗犷赛璐璐上色，橙黄配色像七十年代的漫画封面。四张同一风格参数的作品展示其稳定性。",
+  "desc_en": "A blonde girl in oversized orange glasses, drawn with hand-inked lines and rough cel colouring. The orange-yellow palette evokes a 1970s comic cover.",
+  "creator": "OscarAI",
+  "handle": "@Artedeingenio",
+  "platform": "X",
+  "url": "https://x.com/Artedeingenio/status/2125134004424962458",
+  "model": "Midjourney",
+  "prompt": "--sref 231973479",
+  "promptSource": "正文",
+  "likes": 93,
+  "postedAt": "2026-11-24",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "日系动漫",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "日系"
+   ],
+   "题材": [
+    "时尚美妆"
+   ],
+   "情绪": [
+    "轻松欢快"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2125134004424962458.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2125134004424962458.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2125134004424962458.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125134004424962458_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125134004424962458_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2125134004424962458_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "anime",
+    "film-retro"
+   ],
+   "region": [
+    "japanese"
+   ],
+   "genre": [
+    "fashion-beauty"
+   ],
+   "mood": [
+    "lighthearted"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2124728480168640921",
+  "title": "纸雕与摄影",
+  "title_en": "Photograph Meets Paper Relief",
+  "desc": "真实摄影与分层纸雕叠合的海报，少女与鹅同框，下半幅变成纸质浮雕。",
+  "desc_en": "A poster shows a red-haired girl holding a goose as a photograph above and as layered paper relief below. Vertical Chinese text accompanies the quiet mirrored pair.",
+  "creator": "Ziha",
+  "handle": "@Ziha_ai",
+  "platform": "X",
+  "url": "https://x.com/Ziha_ai/status/2124728480168640921",
+  "model": "GPT Image 2.5",
+  "likes": 91,
+  "postedAt": "2026-11-23",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "广告大片",
+    "水彩绘本"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "时尚美妆",
+    "宠物动物"
+   ],
+   "情绪": [
+    "温暖治愈"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2124728480168640921.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2124728480168640921.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2124728480168640921.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124728480168640921_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2124728480168640921_3.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "commercial",
+    "watercolor-storybook"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "fashion-beauty",
+    "animals"
+   ],
+   "mood": [
+    "heartwarming"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2121636534801604878",
+  "title": "珍珠母与绯红",
+  "title_en": "Pearl and Crimson Still Life",
+  "desc": "金箔叶片、石榴与白牡丹围绕沉睡的面孔，像一件静物油画与时装大片的混合体。红与金的对比克制而华丽。",
+  "desc_en": "Gold leaves, pomegranates and white peonies surround a sleeping face. It blends still-life painting with a fashion editorial in restrained red and gold.",
+  "creator": "La Phalène Libre 🪶 (Lilou)",
+  "handle": "@laphalenelibre",
+  "platform": "X",
+  "url": "https://x.com/laphalenelibre/status/2121636534801604878",
+  "model": "Midjourney",
+  "likes": 83,
+  "postedAt": "2026-11-14",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "广告大片"
+   ],
+   "地域氛围": [
+    "欧洲"
+   ],
+   "题材": [
+    "时尚美妆"
+   ],
+   "情绪": [
+    "浪漫心动"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2121636534801604878.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2121636534801604878.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2121636534801604878.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2121636534801604878_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2121636534801604878_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2121636534801604878_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "commercial"
+   ],
+   "region": [
+    "european"
+   ],
+   "genre": [
+    "fashion-beauty"
+   ],
+   "mood": [
+    "romantic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2136168278414229925",
+  "title": "给圣诞驱魔",
+  "title_en": "Exorcising Christmas",
+  "desc": "圣诞老人被层叠的眼睛、棋盘透视和红框拼贴改造成迷幻祭坛画。",
+  "desc_en": "Santa becomes a psychedelic altar piece covered in layered eyes, checkerboard stairs and red frames. A dense and highly personal digital collage.",
+  "creator": "BLΛC",
+  "handle": "@blac_ai",
+  "platform": "X",
+  "url": "https://x.com/blac_ai/status/2136168278414229925",
+  "likes": 75,
+  "postedAt": "2026-12-24",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "美式"
+   ],
+   "题材": [
+    "奇幻神话"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2136168278414229925.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2136168278414229925.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2136168278414229925.jpg",
+  "tags_en": {
+   "style": [
+    "surreal-dream"
+   ],
+   "region": [
+    "american"
+   ],
+   "genre": [
+    "fantasy-myth"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2130981390586155505",
+  "title": "松散水彩漂移",
+  "title_en": "Loose Watercolor Drifter",
+  "desc": "V9 的\"松散水彩\"系列：宽大笔触、湿画法晕染、无线稿，一个人物剪影像颜料自己流出来。四张分别是青绿斗篷、红裙舞者、墨色萨克斯手和橙色和服。",
+  "desc_en": "A robed figure with a staff dissolves into broad teal washes on white. The series uses wet-on-wet colour with no linework.",
+  "creator": "Amira Zairi",
+  "handle": "@azed_ai",
+  "platform": "X",
+  "url": "https://x.com/azed_ai/status/2130981390586155505",
+  "model": "Midjourney V9",
+  "prompt": "Abstract watercolor wash of a [subject], loose oversized brushstrokes, broad flowing color shapes, minimal detail, soft pigment bleeding, expressive wet-on-wet texture, simplified forms, airy composition, no linework, no outlines, white background",
+  "promptSource": "正文",
+  "likes": 74,
+  "postedAt": "2026-12-10",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "水彩绘本",
+    "国风水墨"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "奇幻神话"
+   ],
+   "情绪": [
+    "孤独忧郁"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2130981390586155505.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2130981390586155505.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2130981390586155505.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130981390586155505_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130981390586155505_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130981390586155505_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "watercolor-storybook",
+    "chinese-ink"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "fantasy-myth"
+   ],
+   "mood": [
+    "melancholy"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2128617823568277747",
+  "title": "异时空国王",
+  "title_en": "King From Another Time",
+  "desc": "披豹纹与金鳞长袍的男人坐在飞碟下，手边是复古打字机与比分牌，远处城市耸立。",
+  "desc_en": "A man in furs and gilded scales sips from a cup beneath a flying saucer, beside a vintage keyboard and scoreboard. It plays like a still from a lost retro science-fiction film.",
+  "creator": "Julian C",
+  "handle": "@Julianc_AI",
+  "platform": "X",
+  "url": "https://x.com/Julianc_AI/status/2128617823568277747",
+  "likes": 63,
+  "postedAt": "2026-12-03",
+  "orientation": "portrait",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古",
+    "超现实梦境"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "科幻",
+    "喜剧搞笑"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2128617823568277747.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2128617823568277747.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2128617823568277747.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128617823568277747_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128617823568277747_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2128617823568277747_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro",
+    "surreal-dream"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "sci-fi",
+    "comedy"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2130920365182578945",
+  "title": "胶片接触印样",
+  "title_en": "Darkroom Contact Sheet Romance",
+  "desc": "《We Were Supposed to Fall in Love》：用旧提示词在 V9 中重跑，得到烫金色颜料脸、青绿色底片印样、动态模糊的接触印相和泛黄的长曝光肖像，边缘带红色标记笔和片孔。",
+  "desc_en": "A blurred, gilded and vividly tinted face looks like a print from an experimental darkroom. The series uses contact sheets, sprocket holes and red marker to suggest a love that never happened.",
+  "creator": "CoffeeVectors",
+  "handle": "@CoffeeVectors",
+  "platform": "X",
+  "url": "https://x.com/CoffeeVectors/status/2130920365182578945",
+  "model": "Midjourney V9",
+  "likes": 15,
+  "postedAt": "2026-12-10",
+  "orientation": "landscape",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "爱情青春"
+   ],
+   "情绪": [
+    "催泪伤感",
+    "浪漫心动"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2130920365182578945.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2130920365182578945.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2130920365182578945.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130920365182578945_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130920365182578945_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130920365182578945_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "film-retro"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "romance-youth"
+   ],
+   "mood": [
+    "tearjerker",
+    "romantic"
+   ]
+  }
+ },
+ {
+  "id": "img-x-2130789339441303999",
+  "title": "黑色拼贴残片",
+  "title_en": "Black Collage Fragments",
+  "desc": "V9 做的黑底拼贴与抽象：撕裂报纸拼成的面孔、黑白色块的粗糙版画、发光方块里的孤影、田野与证件照般的人像。偏向抽象表现主义与旧照片肌理。",
+  "desc_en": "A face is assembled from torn newspaper and photo scraps on black. Paper, ink and scratch textures give it the presence of physical collage art.",
+  "creator": "Merzmensch Kosmopol",
+  "handle": "@Merzmensch",
+  "platform": "X",
+  "url": "https://x.com/Merzmensch/status/2130789339441303999",
+  "model": "Midjourney V9",
+  "likes": 8,
+  "postedAt": "2026-12-09",
+  "orientation": "landscape",
+  "duration": 0,
+  "tags": {
+   "画风": [
+    "超现实梦境",
+    "胶片复古"
+   ],
+   "地域氛围": [
+    "无明显地域"
+   ],
+   "题材": [
+    "时尚美妆"
+   ],
+   "情绪": [
+    "诡异不安"
+   ]
+  },
+  "medium": "image",
+  "page_zh": "https://daiyixiang666.github.io/awesome-ai-video-prompts/w/img-x-2130789339441303999.html",
+  "page_en": "https://daiyixiang666.github.io/awesome-ai-video-prompts/en/w/img-x-2130789339441303999.html",
+  "cover": "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/covers/img-x-2130789339441303999.jpg",
+  "images": [
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130789339441303999_2.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130789339441303999_3.jpg",
+   "https://pub-d91909c40e15473d95667d24ef916274.r2.dev/img/img-x-2130789339441303999_4.jpg"
+  ],
+  "tags_en": {
+   "style": [
+    "surreal-dream",
+    "film-retro"
+   ],
+   "region": [
+    "no-region"
+   ],
+   "genre": [
+    "fashion-beauty"
+   ],
+   "mood": [
+    "eerie"
+   ]
+  }
+ },
+ {
   "id": "x-2132439989971460118",
   "title": "花田涂抹",
   "title_en": "Smearing the Flower Field",
