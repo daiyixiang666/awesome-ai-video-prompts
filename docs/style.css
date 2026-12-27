@@ -86,3 +86,17 @@ nav a.sub:hover { color: var(--accent-ink); filter: brightness(1.08); }
 .prose h2 { font-size: 18px; margin: 26px 0 8px; }
 .prose ul { padding-left: 1.2em; line-height: 1.8; }
 .prose p { line-height: 1.8; }
+
+/* 顶部导航：文字不断行；手机上分两行，四个主入口平分第二行 */
+.top nav a { white-space: nowrap; }
+@media (max-width: 600px) {
+  .top { gap: 0 12px; padding-block: 8px 0; }
+  .top nav { display: contents; }
+  .brand { margin-right: auto; padding-block: 6px; }
+  .top nav a.sub, .top nav a.lang, .top nav a[href^="https://github.com/"] { order: 1; }
+  .top::after { content: ""; order: 2; flex-basis: 100%; }
+  .top nav a { order: 3; font-size: 14px; }
+  .top nav a:not(.sub):not(.lang):not([href^="https://github.com/"]) { flex: 1 1 0; text-align: center; padding-block: 9px 11px; font-size: 15px; color: var(--fg); }
+  .tabs { flex-wrap: nowrap; gap: 2px; }
+  .tab { padding: 8px 9px; font-size: 16px; white-space: nowrap; }
+}
